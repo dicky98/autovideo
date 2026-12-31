@@ -1,0 +1,28 @@
+services:
+  autovideo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: autovideo-wan22:latest
+    container_name: autovideo-wan22
+    ports:
+      - "8000:8000"
+    environment:
+      AUTOVIDEO_ENGINE_MODE: auto
+      AUTOVIDEO_MEMORY_MODE: auto
+      AUTOVIDEO_ENABLE_TF32: "true"
+      AUTOVIDEO_COMPILE_TRANSFORMER: "false"
+      AUTOVIDEO_MODELS_DIR: /app/models
+      AUTOVIDEO_OUTPUTS_DIR: /app/outputs
+    volumes:
+      - ./models:/app/models:ro
+      - ./outputs:/app/outputs
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    ipc: host
+    restart: unless-stopped

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Model weights & runtime outputs (stored in Google Drive / local NVMe)
+models/
+outputs/
+*.mp4
+*.mov
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Staging & temporary files
+.cache/
+*.tmp
+*.aria2
+configs/drive_manifest.partial.json
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*service-account*.json
+*credentials*.json
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
