@@ -36,26 +36,68 @@ autovideo/
 ├── configs/
 │   └── drive_manifest.json         # Google Drive 权重清单（含 File ID / Size / SHA256）
 ├── notebooks/
-│   └── sync_wan22_to_gdrive.ipynb  # Google Colab 一键内网加速同步脚本（断点跳过 + 去重）
+│   ├── sync_wan22_to_gdrive.ipynb   # Google Colab 一键内网加速同步脚本（断点跳过 + 去重）
+│   └── colab_h100_wan22_t2v.ipynb   # Google Colab H100 逐镜生成竖屏故事 Notebook
 ├── scripts/
-│   ├── sync_hf_to_gdrive.py        # Hugging Face -> Google Drive 有界磁盘流式同步与去重脚本
-│   ├── pull_models_from_gdrive.py  # H100 节点从 Google Drive（或 HF 回退）拉取与 SHA256 校验脚本
-│   ├── h100_bootstrap.sh           # H100 一键环境初始化、权重拉取与服务启动脚本
-│   └── h100_validate.py            # H100 端到端验收与性能基准测试脚本
+│   ├── sync_hf_to_gdrive.py         # Hugging Face -> Google Drive 有界磁盘流式同步与去重脚本
+│   ├── pull_models_from_gdrive.py   # H100 节点从 Google Drive（或 HF 回退）拉取与 SHA256 校验脚本
+│   ├── parse_storyboard.py          # 多格式分镜 Markdown -> Wan 2.2 JSON 解析工具
+│   ├── render_story.py              # 9:16 竖屏逐镜生成、TTS 配音与大字幕合成 CLI
+│   ├── h100_bootstrap.sh            # H100 一键环境初始化、权重拉取与服务启动脚本
+│   └── h100_validate.py             # H100 端到端验收与性能基准测试脚本
+├── storyboards/
+│   ├── batch2_buddhist_stories.md   # 第二批佛教文化故事脚本（当前含故事 1–4 完整版）
+│   └── batch2_parsed.json           # 结构化解析后的分镜与提示词 JSON
 ├── src/autovideo/
-│   ├── app.py                      # FastAPI 路由与 SSE 接口
-│   ├── config.py                   # pydantic-settings 配置项（AUTOVIDEO_*）
-│   ├── engine.py                   # Wan22Engine (H100 GPU) 与 MockVideoEngine (CPU 预览)
-│   ├── image_utils.py              # EXIF 纠正、URL/Base64 读取、16 倍数等比裁剪缩放
-│   ├── schemas.py                  # 请求/响应模型与 Wan 2.2 参数校验
-│   ├── task_manager.py             # 单卡队列、取消控制、SSE 广播、持久化
-│   └── static/                     # Vanilla HTML/CSS/JS 暗房风格 Studio Web UI
+│   ├── app.py                       # FastAPI 路由与 SSE 接口
+│   ├── config.py                    # pydantic-settings 配置项（AUTOVIDEO_*）
+│   ├── engine.py                    # Wan22Engine (H100 GPU) 与 MockVideoEngine (CPU 预览)
+│   ├── image_utils.py               # EXIF 纠正、URL/Base64 读取、16 倍数等比裁剪缩放
+│   ├── schemas.py                   # 请求/响应模型与 Wan 2.2 参数校验
+│   ├── storyboard.py                # 多排版分镜表解析与合规提示词构造器
+│   ├── story_renderer.py            # 逐镜生成、edge-tts 配音、混音与 ASS 字幕烧录引擎
+│   ├── task_manager.py              # 单卡队列、取消控制、SSE 广播、持久化
+│   └── static/                      # Vanilla HTML/CSS/JS 暗房风格 Studio Web UI
 ├── tests/
-│   └── test_autovideo.py           # 单元与端到端 API 测试
+│   └── test_autovideo.py            # 单元与端到端 API/分镜/渲染测试
 ├── Dockerfile
 ├── docker-compose.yml
 └── pyproject.toml
 ```
+
+## 佛教文化故事竖屏流水线 & Colab H100 一键运行
+
+项目内置 **Wan 2.2 T2V-A14B** 竖屏（9:16，`720×1280`）逐镜生成管线，专为中老年受众优化：慢速中文 TTS（`edge-tts`，`rate=-12%`，含 0.35s 句间气口）、黑描边大号白字 ASS/SRT 字幕（单行 `<=14` 字，底部 12% 安全边距）、严格合规负面提示词（无可读文字、无佛像特写、人物背影/剪影），以及按镜头断线续渲。
+
+### 方式一：Google Colab H100 一键生成（推荐）
+
+直接在浏览器打开已上传至 Google Drive 的生产 Notebook：
+- **`colab_h100_wan22_t2v.ipynb`**：`https://colab.research.google.com/drive/1uu_pRbEyTJx1sQ_NiPf4YAvL2u_aBCXh`
+
+**存储建议**：Colab H100 会自动复用 Drive 中已同步的 T2V 分片，并用 `aria2c -x 16` 从 Hugging Face 极速补齐缺失分片至本地 NVMe `/content/models/Wan2.2-T2V-A14B-Diffusers`（加载比直接读取 Drive FUSE 快 10–20 倍）；而所有生成的镜头、配音、字幕与成片则直接写入 `/content/drive/MyDrive/autovideo/renders/`，断线不丢进度。
+
+### 方式二：命令行逐镜渲染与本地 CPU 预览
+
+```bash
+# 1) 解析分镜表为结构化 JSON（兼容 stories 1–4 / 5–8 / 9–12 三种排版）
+.venv/bin/python scripts/parse_storyboard.py
+
+# 2) 本地 CPU Mock 预览测试（故事 1 · 60 秒版全 11 镜）
+.venv/bin/python scripts/render_story.py \
+  --story 1 --variant 60s --engine mock \
+  --width 368 --height 640 --steps 4 --fps 16 \
+  --output-dir outputs/story_mock_test
+
+# 3) H100 GPU 正式生成（720x1280 竖屏，自动断点续渲）
+.venv/bin/python scripts/render_story.py \
+  --story 1 --variant 60s --engine wan22 \
+  --width 720 --height 1280 --steps 40 --fps 16 \
+  --models-dir /content/models \
+  --output-dir outputs/stories
+```
+
+> 发布时请在平台勾选 **「AI 生成内容」** 声明。当前 `storyboards/batch2_buddhist_stories.md` 已收录故事 1–4 完整文稿（含推荐首测的故事 1《贝叶经》），如需扩充故事 5–12，直接追加后重新运行 `scripts/parse_storyboard.py` 即可。
+
 
 ## H100 部署与验证步骤
 

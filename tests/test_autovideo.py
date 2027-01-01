@@ -285,3 +285,127 @@ def test_e2e_api_t2v_i2v_sse_and_mp4(tmp_path: Path) -> None:
 
         listed = client.get("/api/v1/jobs").json()
         assert listed["total"] == 2
+
+
+def test_storyboard_parser_dialects_and_compliance(tmp_path: Path) -> None:
+    import re
+    from autovideo.storyboard import UNIFIED_STYLE_STRING, parse_storyboard_markdown
+
+    repo_md = Path(__file__).resolve().parents[1] / "storyboards" / "batch2_buddhist_stories.md"
+    batch = parse_storyboard_markdown(repo_md)
+    assert len(batch.stories) >= 4
+    by_id = {s.story_id: s for s in batch.stories}
+    for sid in (1, 2, 3, 4):
+        st = by_id[sid]
+        assert st.narration_60s.strip()
+        assert st.narration_3min.strip()
+        assert len(st.shots) >= 14
+        assert len(st.shots_60s) >= 9
+        for sh in st.shots:
+            assert "+STYLE" not in sh.prompt_en
+            assert "+STYLE" not in sh.t2v_prompt
+            assert sh.t2v_prompt.endswith(UNIFIED_STYLE_STRING)
+            assert "Buddha statue close-up" in sh.negative_prompt
+            forbidden_re = "light" + "ricks|" + r"\blt" + r"x\b|lt" + "x-"
+            assert not re.search(forbidden_re, sh.t2v_prompt, flags=re.IGNORECASE)
+
+    # Verify Dialects 5-8 and 9-12 parsing via synthetic fixture
+    fixture = tmp_path / "dialects.md"
+    fixture.write_text(
+        "## 5. 白马寺测试\n\n"
+        "#### 60 秒版\n"
+        "这是白马寺的六十秒旁白。\n"
+        "第二行。\n\n"
+        "#### 3 分钟版\n"
+        "这是白马寺的三分钟旁白。\n\n"
+        "> 保留镜 1、3\n"
+        "| 时间戳 | 旁白 | 画面描述 | 图像提示词 | 镜头运动 | 动态词 | 字幕 |\n"
+        "|---|---|---|---|---|---|---|\n"
+        "| 0:00–0:08 | 第一镜 | 寺门 | 古寺山门 / ancient temple gate, warm light | 推近 | slow push-in | 白马寺／千年古刹 |\n"
+        "| 0:08–0:16 | 第二镜 | 庭院 | 古寺庭院 / temple courtyard, soft light | 横移 | slow pan | 庭院深深 |\n"
+        "| 0:16–0:24 | 第三镜 | 夕阳 | 古寺夕阳 / temple at sunset, silhouettes | 拉远 | slow pull-back | 夕阳西下 |\n\n"
+        "## 9. 寒山寺测试\n\n"
+        "**60 秒版（约 250 字）**\n"
+        "月落乌啼霜满天。\n\n"
+        "**3 分钟版（约 750 字）**\n"
+        "江枫渔火对愁眠。\n\n"
+        "| 时间戳 | 旁白 | 画面描述 | 图像提示词 | 镜头运动 | 动态词 | 字幕 |\n"
+        "|---|---|---|---|---|---|---|\n"
+        "| 0:00–0:10 ★ | 钟声 | 姑苏 | 枫桥夜泊；river bridge at dusk, lanterns, no text | 推近 | mist drifting | 寒山寺钟声 |\n",
+        encoding="utf-8",
+    )
+    syn = parse_storyboard_markdown(fixture)
+    assert [s.story_id for s in syn.stories] == [5, 9]
+    s5 = syn.get_story(5)
+    assert s5.dialect == "stories_5_8"
+    assert [sh.shot_id for sh in s5.shots_60s] == [1, 3]
+    s9 = syn.get_story(9)
+    assert s9.dialect == "stories_9_12"
+    assert [sh.shot_id for sh in s9.shots_60s] == [1]
+    assert s9.shots[0].prompt_en.startswith("river bridge at dusk")
+    assert s9.shots[0].t2v_prompt.endswith(UNIFIED_STYLE_STRING)
+
+
+def test_story_renderer_helpers_and_mock_pipeline(tmp_path: Path) -> None:
+    from autovideo.story_renderer import (
+        build_subtitle_entries_for_shot,
+        compute_wan_num_frames,
+        distribute_narration_across_shots,
+        ffprobe_video_stream,
+        render_story_pipeline,
+    )
+    from autovideo.storyboard import parse_storyboard_markdown
+
+    for dur in (2.0, 4.0, 5.0, 6.5, 10.0):
+        nf = compute_wan_num_frames(dur, fps=16)
+        assert 49 <= nf <= 121
+        assert (nf - 1) % 4 == 0
+
+    repo_md = Path(__file__).resolve().parents[1] / "storyboards" / "batch2_buddhist_stories.md"
+    story1 = parse_storyboard_markdown(repo_md).get_story(1)
+    chunks = distribute_narration_across_shots(story1.narration_60s, story1.shots_60s, variant="60s")
+    assert len(chunks) == len(story1.shots_60s)
+    assert all(c.strip() for c in chunks)
+
+    subs = build_subtitle_entries_for_shot("一片树叶能存住几百年的字，您信吗？在云南西双版纳，傣族人把书写在贝叶上。", [], 0.0, 6.0, max_chars=14)
+    assert subs and all(len(e.text) <= 14 for e in subs)
+
+    out_dir = tmp_path / "renders"
+    manifest = render_story_pipeline(
+        story1,
+        variant="60s",
+        output_dir=out_dir,
+        engine_mode="mock",
+        width=192,
+        height=320,
+        steps=2,
+        fps=16,
+        enable_tts=False,
+        max_shots=2,
+    )
+    assert manifest["shot_count"] == 2
+    assert Path(manifest["clean_video_path"]).is_file()
+    assert Path(manifest["final_video_path"]).is_file()
+    assert Path(manifest["ass_subtitles_path"]).is_file()
+    assert Path(manifest["srt_subtitles_path"]).is_file()
+
+    probe = ffprobe_video_stream(Path(manifest["final_video_path"]))
+    vstream = next(s for s in probe["streams"] if s["codec_type"] == "video")
+    assert vstream["width"] == 192 and vstream["height"] == 320
+    assert vstream["codec_name"] == "h264"
+
+    # Re-run without overwrite should resume both generated shots
+    manifest2 = render_story_pipeline(
+        story1,
+        variant="60s",
+        output_dir=out_dir,
+        engine_mode="mock",
+        width=192,
+        height=320,
+        steps=2,
+        fps=16,
+        enable_tts=False,
+        max_shots=2,
+    )
+    assert all(s["resumed"] for s in manifest2["shots"])
+

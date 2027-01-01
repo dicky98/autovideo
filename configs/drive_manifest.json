@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "verified": false,
-  "updated_at": "2026-12-31T10:05:21Z",
+  "updated_at": "2027-01-01T07:29:09Z",
   "drive_root_folder_id": "1PCcu-gwGM6KR9Tf2jS26MwfDXro26TEL",
   "drive_root_folder_url": "https://drive.google.com/drive/folders/1PCcu-gwGM6KR9Tf2jS26MwfDXro26TEL",
   "drive_models_folder_id": "1WbWmIk1YZ77m5USgYbRp4MmRPHrcMaS5",
@@ -20,9 +20,9 @@
         "vae": "1_tRB47rnIdaLzltapXoHDPUNUG-OomWk"
       },
       "expected_file_count": 49,
-      "synced_file_count": 21,
+      "synced_file_count": 26,
       "expected_total_bytes": 126200628126,
-      "synced_total_bytes": 23029506,
+      "synced_total_bytes": 21167646978,
       "files": [
         {
           "path": ".gitattributes",
@@ -194,43 +194,43 @@
         },
         {
           "path": "text_encoder/model-00001-of-00003.safetensors",
-          "drive_file_id": null,
+          "drive_file_id": "1KItRxpCKXRci0dpKVrXzfSumb83FThEU",
           "parent_folder_id": "1wknNfukvoG329W_bcv-7Dev-SF2q_tiF",
           "size": 4935812536,
           "sha256": "a8e861969c7433e707cc5a74065d795d36cca07ec96eb6763eb4083df7248f58",
-          "synced": false
+          "synced": true
         },
         {
           "path": "text_encoder/model-00002-of-00003.safetensors",
-          "drive_file_id": null,
+          "drive_file_id": "1kuad5U9Xw37FVWtS9UhKg6qHyaWRkpqF",
           "parent_folder_id": "1wknNfukvoG329W_bcv-7Dev-SF2q_tiF",
           "size": 4983103192,
           "sha256": "d57d948ece4837d850b7a859a4415121d57cacf8b9ee1d4db200c67f592902d7",
-          "synced": false
+          "synced": true
         },
         {
           "path": "text_encoder/model-00003-of-00003.safetensors",
-          "drive_file_id": null,
+          "drive_file_id": "1Xjk-TVNhY8KcpO9EFL3zzoAtU7ezNtJU",
           "parent_folder_id": "1wknNfukvoG329W_bcv-7Dev-SF2q_tiF",
           "size": 1442935480,
           "sha256": "0da9ee284e21d1406df708788db1d502d95d75f69faa25cd26151bf8829b7c5f",
-          "synced": false
+          "synced": true
         },
         {
           "path": "transformer/diffusion_pytorch_model-00001-of-00012.safetensors",
-          "drive_file_id": null,
+          "drive_file_id": "1ElkGJqb5lMdJYv3UCFoY6Jbx4sqro94c",
           "parent_folder_id": "11KLj9FfPN5zkuRKTyPQ37JWTv3lDWHbz",
           "size": 4863171808,
           "sha256": "299e6304544f2783896372fa919e755a8bb9ab8caf898ce08a678dae391e1179",
-          "synced": false
+          "synced": true
         },
         {
           "path": "transformer/diffusion_pytorch_model-00002-of-00012.safetensors",
-          "drive_file_id": null,
+          "drive_file_id": "1hJNzRLFF7wXqbUp6e3lPEisKA2zderto",
           "parent_folder_id": "11KLj9FfPN5zkuRKTyPQ37JWTv3lDWHbz",
           "size": 4919594456,
           "sha256": "4eab1c97044607b5cd4c7647dc84d2274214b361018bbfb37f54206521d16440",
-          "synced": false
+          "synced": true
         },
         {
           "path": "transformer/diffusion_pytorch_model-00003-of-00012.safetensors",

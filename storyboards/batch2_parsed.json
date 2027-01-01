@@ -1,0 +1,1405 @@
+{
+  "source_path": "/home/antigravity/autovideo/storyboards/batch2_buddhist_stories.md",
+  "unified_style": "cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+  "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render",
+  "story_count": 4,
+  "stories": [
+    {
+      "story_id": 1,
+      "title": "一片叶子上的书：贝叶经与“绿叶信”",
+      "dialect": "stories_1_4",
+      "narration_60s": "一片树叶，能存住几百年的字，您信吗？\n在云南西双版纳，\n傣族人把书，写在贝叶上。\n贝叶来自贝叶棕，\n傣语叫它“戈兰”。\n叶子采下，要煮、要晒，\n要磨光、压平，裁成长条。\n再用铁笔，一字一字刻上去，\n涂上颜料，擦净，字就显出来。\n相传古时候，有个傣族青年远行，\n和未婚妻靠鹦鹉传信。\n信写在芭蕉叶上，\n没送到，叶子先枯了。\n后来他发现一种叶子，\n被虫咬过，纹路还清清楚楚。\n他把字刻上去，\n走了许多天，字迹完好。\n傣家人叫它“绿叶信”，\n象征光明，也象征爱情。\n后来，人们用贝叶刻经典，\n也记历法、医药和历史。\n一片叶子，存住了几百年。\n东西不在贵重，在用心。\n把这片叶子，转给家人看看。",
+      "narration_3min": "一片树叶，能存住几百年的字，您信吗？\n在云南西双版纳，\n傣族人把书，写在一种树叶上。\n这种叶子，叫贝叶。\n它来自一棵高大的棕榈树，\n植物学上叫贝叶棕，\n傣语叫它“戈兰”。\n这棵树不是本地原生的，\n是当年随南传佛教，\n一路从印度、缅甸引种来的，\n所以多半种在佛寺旁边。\n它还有个脾气：\n长几十年，一生只开一次花，\n开完花，结完果，树就老去了。\n可它的叶子，又长又韧，\n正好拿来写字。\n怎么做呢？\n先从树顶采下大叶，\n裁成整齐的长条，\n大约一尺半长、三寸宽。\n然后放进大锅，慢慢地煮，\n煮上大半天，\n水里还要加柠檬或酸角。\n这是为了去掉叶肉里的养分，\n让叶子不容易生虫、发霉。\n煮好捞出，晒干，\n用细砂把叶面磨得光滑，\n再压平、阴干，留着备用。\n写的时候，不用毛笔，\n用一支针一样的铁笔，\n一字一字，轻轻刻上去。\n力道最讲究：\n轻了，颜料吃不进去；\n重了，又伤了叶子的纤维。\n刻完，涂上颜料，\n再淡淡抹一层植物油，擦净，\n字就清清楚楚显出来了。\n字不在表面，在刻痕里面，\n所以放几百年，也不容易褪。\n最后，几十片叶子叠成一册，\n上下夹上木板，穿绳系紧，\n叶边刷上金粉，防虫防潮。\n这就是贝叶经，傣语叫“坦兰”。\n为什么偏偏选叶子？\n傣族有个流传很久的传说。\n相传古时候，有个傣族青年，\n为了寻找光明，远走他乡，\n辞别了未婚妻。\n两人每天写一封信，\n把字刻在芭蕉叶上，\n由一只鹦鹉来回传递。\n可路越走越远，\n芭蕉叶还没送到，就枯了，\n字迹也看不清了。\n一天，青年在森林里，\n看见一片戈兰树的叶子，\n被虫子咬过，\n纹路却清清楚楚。\n他心里一动：\n把字刻在这种叶子上，会怎样？\n他试着刻了一封信，\n走了许多天，字迹完好无损。\n从此，傣家人把这种叶子，\n叫作“绿叶信”，\n象征光明，也象征爱情。\n这是传说，不是史实，\n但后来的事，是真的。\n元明之际，傣族人开始用\n自己的文字，刻写贝叶经。\n刻的不只是经典，\n还有历法、医药、法律，\n还有诗歌、故事和民族历史。\n可以说，贝叶经就是\n傣族人的一部百科全书。\n二零零八年，这门手艺\n列入了国家级非物质文化遗产。\n一片叶子，存住了几百年的字，\n靠的不是叶子金贵，\n是几代人，一刀一刀的用心。\n愿您手边的日子，\n也被这样用心对待。\n把这片“绿叶信”，转给家人吧。",
+      "shots": [
+        {
+          "shot_id": 1,
+          "timestamp": "0:00–0:08",
+          "start_s": 0.0,
+          "end_s": 8.0,
+          "duration_s": 8.0,
+          "is_60s": true,
+          "narration": "一片树叶，能存住几百年的字，您信吗？在云南西双版纳，傣族人把书，写在一种树叶上。",
+          "visual_zh": "晨光中高大的贝叶棕全景，扇形大叶展开，山下傣寨与佛塔远景",
+          "prompt_zh": "热带晨光下的贝叶棕与傣寨远景",
+          "prompt_en": "towering talipot palm with huge fan leaves above a Dai village and white pagoda at dawn, wide shot cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "slow push-in, palm fronds swaying gently in morning breeze, mist drifting",
+          "subtitle_raw": "一片树叶／能存住几百年的字",
+          "subtitle_lines": [
+            "一片树叶",
+            "能存住几百年的字"
+          ],
+          "t2v_prompt": "towering talipot palm with huge fan leaves above a Dai village and white pagoda at dawn, wide shot, slow push-in, palm fronds swaying gently in morning breeze, mist drifting, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 2,
+          "timestamp": "0:08–0:19",
+          "start_s": 8.0,
+          "end_s": 19.0,
+          "duration_s": 11.0,
+          "is_60s": false,
+          "narration": "这种叶子，叫贝叶。它来自一棵高大的棕榈树，植物学上叫贝叶棕，傣语叫它“戈兰”。",
+          "visual_zh": "仰拍树冠，阳光穿过扇叶；老人背影站在树下仰望",
+          "prompt_zh": "仰拍贝叶棕树冠与老人背影",
+          "prompt_en": "low angle view of giant fan palm crown, elderly Dai man from behind looking up, sunbeams through leaves cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢上摇",
+          "motion_en": "slow tilt up, light rays shifting through leaves, gentle leaf movement",
+          "subtitle_raw": "这种叶子叫贝叶／傣语叫“戈兰”",
+          "subtitle_lines": [
+            "这种叶子叫贝叶",
+            "傣语叫“戈兰”"
+          ],
+          "t2v_prompt": "low angle view of giant fan palm crown, elderly Dai man from behind looking up, sunbeams through leaves, slow tilt up, light rays shifting through leaves, gentle leaf movement, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 3,
+          "timestamp": "0:19–0:31",
+          "start_s": 19.0,
+          "end_s": 31.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "这棵树不是本地原生的，是当年随南传佛教，一路从印度、缅甸引种来的，所以多半种在佛寺旁边。",
+          "visual_zh": "傣式佛寺院落，贝叶棕与菩提树并立，僧侣与村民背影远景（不特写）",
+          "prompt_zh": "佛寺院落中的贝叶棕",
+          "prompt_en": "Dai temple courtyard with tall palm trees beside the hall, distant figures from behind cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "slow lateral dolly, leaves rustling, soft shadows moving",
+          "subtitle_raw": "随南传佛教引种而来／多半种在佛寺旁",
+          "subtitle_lines": [
+            "随南传佛教引种而来",
+            "多半种在佛寺旁"
+          ],
+          "t2v_prompt": "Dai temple courtyard with tall palm trees beside the hall, distant figures from behind, slow lateral dolly, leaves rustling, soft shadows moving, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 4,
+          "timestamp": "0:31–0:43",
+          "start_s": 31.0,
+          "end_s": 43.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "它还有个脾气：长几十年，一生只开一次花，开完花，结完果，树就老去了。可它的叶子，又长又韧，正好拿来写字。",
+          "visual_zh": "树顶巨大花序特写转落叶飘下；手抚摸长韧叶条",
+          "prompt_zh": "贝叶棕巨大花序与飘落的长叶",
+          "prompt_en": "huge branching palm inflorescence at treetop, one long leaf drifting down cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "下摇跟随落叶",
+          "motion_en": "slow tilt down following a falling leaf, gentle sway",
+          "subtitle_raw": "长几十年／一生只开一次花",
+          "subtitle_lines": [
+            "长几十年",
+            "一生只开一次花"
+          ],
+          "t2v_prompt": "huge branching palm inflorescence at treetop, one long leaf drifting down, slow tilt down following a falling leaf, gentle sway, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 5,
+          "timestamp": "0:43–0:54",
+          "start_s": 43.0,
+          "end_s": 54.0,
+          "duration_s": 11.0,
+          "is_60s": true,
+          "narration": "怎么做呢？先从树顶采下大叶，裁成整齐的长条，大约一尺半长、三寸宽。",
+          "visual_zh": "工匠背影在梯上采叶；木桌上裁切长条，手部特写无文字",
+          "prompt_zh": "采叶与裁切贝叶长条",
+          "prompt_en": "craftsman from behind harvesting a giant palm leaf, hands trimming long leaf strips on wooden table, no readable text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定，轻微推近",
+          "motion_en": "subtle push-in, hands moving slowly and steadily",
+          "subtitle_raw": "采下大叶／裁成整齐的长条",
+          "subtitle_lines": [
+            "采下大叶",
+            "裁成整齐的长条"
+          ],
+          "t2v_prompt": "craftsman from behind harvesting a giant palm leaf, hands trimming long leaf strips on wooden table, no readable text, subtle push-in, hands moving slowly and steadily, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 6,
+          "timestamp": "0:54–1:06",
+          "start_s": 54.0,
+          "end_s": 66.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "然后放进大锅，慢慢地煮，煮上大半天，水里还要加柠檬或酸角。这是为了去掉叶肉里的养分，让叶子不容易生虫、发霉。",
+          "visual_zh": "竹楼院落大锅煮叶，蒸汽升腾，柠檬与酸角置于竹篮",
+          "prompt_zh": "大锅煮贝叶蒸汽升腾",
+          "prompt_en": "palm leaf strips boiling in a large pot in a Dai courtyard, steam rising, basket of lemons beside cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "steam curling upward slowly, gentle bubbling, warm light flicker",
+          "subtitle_raw": "大锅慢慢煮／加柠檬或酸角",
+          "subtitle_lines": [
+            "大锅慢慢煮",
+            "加柠檬或酸角"
+          ],
+          "t2v_prompt": "palm leaf strips boiling in a large pot in a Dai courtyard, steam rising, basket of lemons beside, steam curling upward slowly, gentle bubbling, warm light flicker, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 7,
+          "timestamp": "1:06–1:18",
+          "start_s": 66.0,
+          "end_s": 78.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "煮好捞出，晒干，用细砂把叶面磨得光滑，再压平、阴干，留着备用。",
+          "visual_zh": "竹架上晾晒叶条；手以细砂打磨叶面；木板压平",
+          "prompt_zh": "晾晒打磨压平贝叶",
+          "prompt_en": "leaf strips drying on bamboo racks, hands polishing a leaf with fine sand, wooden press boards cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "slow pan across drying leaves fluttering lightly",
+          "subtitle_raw": "晒干磨光／压平阴干",
+          "subtitle_lines": [
+            "晒干磨光",
+            "压平阴干"
+          ],
+          "t2v_prompt": "leaf strips drying on bamboo racks, hands polishing a leaf with fine sand, wooden press boards, slow pan across drying leaves fluttering lightly, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 8,
+          "timestamp": "1:18–1:32",
+          "start_s": 78.0,
+          "end_s": 92.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "写的时候，不用毛笔，用一支针一样的铁笔，一字一字，轻轻刻上去。力道最讲究：轻了，颜料吃不进去；重了，又伤了叶子的纤维。",
+          "visual_zh": "老人背影伏案，铁笔刻写长条贝叶，手部大特写，刻痕无可读文字",
+          "prompt_zh": "铁笔刻写贝叶手部特写",
+          "prompt_en": "elderly hands engraving a long palm leaf strip with a needle-like iron stylus, macro shot, abstract grooves, no readable text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定微推",
+          "motion_en": "very slow push-in, stylus moving in tiny steady strokes",
+          "subtitle_raw": "不用毛笔／用铁笔轻轻刻",
+          "subtitle_lines": [
+            "不用毛笔",
+            "用铁笔轻轻刻"
+          ],
+          "t2v_prompt": "elderly hands engraving a long palm leaf strip with a needle-like iron stylus, macro shot, abstract grooves, no readable text, very slow push-in, stylus moving in tiny steady strokes, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 9,
+          "timestamp": "1:32–1:44",
+          "start_s": 92.0,
+          "end_s": 104.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "刻完，涂上颜料，再淡淡抹一层植物油，擦净，字就清清楚楚显出来了。字不在表面，在刻痕里面，所以放几百年，也不容易褪。",
+          "visual_zh": "涂抹颜料后布巾擦过，刻痕纹路显现（抽象纹路，不成字）",
+          "prompt_zh": "擦净后刻痕显现",
+          "prompt_en": "cloth wiping pigment across engraved palm leaf, dark grooves appearing, abstract patterns only, no readable text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定",
+          "motion_en": "slow wipe motion revealing grooves, soft light gliding over leaf surface",
+          "subtitle_raw": "涂上颜料擦净／字在刻痕里面",
+          "subtitle_lines": [
+            "涂上颜料擦净",
+            "字在刻痕里面"
+          ],
+          "t2v_prompt": "cloth wiping pigment across engraved palm leaf, dark grooves appearing, abstract patterns only, no readable text, slow wipe motion revealing grooves, soft light gliding over leaf surface, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 10,
+          "timestamp": "1:44–1:56",
+          "start_s": 104.0,
+          "end_s": 116.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "最后，几十片叶子叠成一册，上下夹上木板，穿绳系紧，叶边刷上金粉，防虫防潮。这就是贝叶经，傣语叫“坦兰”。",
+          "visual_zh": "叠叶、木夹板、穿绳、刷金边；成册贝叶经置于木桌暖光中",
+          "prompt_zh": "装帧成册的贝叶经",
+          "prompt_en": "stacked palm leaf manuscript bound between carved wooden covers with cord, gilded edges, warm light, no readable text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "环绕微移",
+          "motion_en": "slow arc movement around the manuscript, dust motes in light",
+          "subtitle_raw": "木板夹紧穿绳／这就是贝叶经",
+          "subtitle_lines": [
+            "木板夹紧穿绳",
+            "这就是贝叶经"
+          ],
+          "t2v_prompt": "stacked palm leaf manuscript bound between carved wooden covers with cord, gilded edges, warm light, no readable text, slow arc movement around the manuscript, dust motes in light, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 11,
+          "timestamp": "1:56–2:09",
+          "start_s": 116.0,
+          "end_s": 129.0,
+          "duration_s": 13.0,
+          "is_60s": true,
+          "narration": "为什么偏偏选叶子？傣族有个流传很久的传说。相传古时候，有个傣族青年，为了寻找光明，远走他乡，辞别了未婚妻。",
+          "visual_zh": "夕阳河边，青年背影背行囊与姑娘背影告别，鹦鹉栖于枝头",
+          "prompt_zh": "河边告别的青年背影与鹦鹉",
+          "prompt_en": "young Dai man with travel bundle from behind saying farewell by a river at sunset, parrot on a branch cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢拉远",
+          "motion_en": "slow pull-back, river shimmering, parrot shifting on branch",
+          "subtitle_raw": "相传古时候／有个傣族青年远行",
+          "subtitle_lines": [
+            "相传古时候",
+            "有个傣族青年远行"
+          ],
+          "t2v_prompt": "young Dai man with travel bundle from behind saying farewell by a river at sunset, parrot on a branch, slow pull-back, river shimmering, parrot shifting on branch, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 12,
+          "timestamp": "2:09–2:21",
+          "start_s": 129.0,
+          "end_s": 141.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "两人每天写一封信，把字刻在芭蕉叶上，由一只鹦鹉来回传递。可路越走越远，芭蕉叶还没送到，就枯了，字迹也看不清了。",
+          "visual_zh": "鹦鹉衔叶飞过山林；枯黄芭蕉叶特写，纹路模糊",
+          "prompt_zh": "鹦鹉衔叶飞越山林",
+          "prompt_en": "parrot carrying a green leaf flying over misty forest, then a withered banana leaf close-up cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "跟随横移",
+          "motion_en": "parrot gliding slowly across frame, wings flapping gently",
+          "subtitle_raw": "鹦鹉传信／芭蕉叶先枯了",
+          "subtitle_lines": [
+            "鹦鹉传信",
+            "芭蕉叶先枯了"
+          ],
+          "t2v_prompt": "parrot carrying a green leaf flying over misty forest, then a withered banana leaf close-up, parrot gliding slowly across frame, wings flapping gently, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 13,
+          "timestamp": "2:21–2:34",
+          "start_s": 141.0,
+          "end_s": 154.0,
+          "duration_s": 13.0,
+          "is_60s": true,
+          "narration": "一天，青年在森林里，看见一片戈兰树的叶子，被虫子咬过，纹路却清清楚楚。他试着刻了一封信，走了许多天，字迹完好无损。",
+          "visual_zh": "林间光斑中虫蛀叶特写；青年背影蹲坐刻叶",
+          "prompt_zh": "虫蛀贝叶纹路特写",
+          "prompt_en": "insect-eaten palm leaf with clear vein patterns in forest light, young man from behind engraving a leaf cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "推近至叶面",
+          "motion_en": "slow push-in on leaf veins, light dappling softly",
+          "subtitle_raw": "虫咬过的叶子／纹路还清清楚楚",
+          "subtitle_lines": [
+            "虫咬过的叶子",
+            "纹路还清清楚楚"
+          ],
+          "t2v_prompt": "insect-eaten palm leaf with clear vein patterns in forest light, young man from behind engraving a leaf, slow push-in on leaf veins, light dappling softly, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 14,
+          "timestamp": "2:34–2:43",
+          "start_s": 154.0,
+          "end_s": 163.0,
+          "duration_s": 9.0,
+          "is_60s": true,
+          "narration": "从此，傣家人把这种叶子，叫作“绿叶信”，象征光明，也象征爱情。这是传说，不是史实，但后来的事，是真的。",
+          "visual_zh": "绿叶在晨光中舒展，远处村寨炊烟",
+          "prompt_zh": "晨光中的绿叶与村寨",
+          "prompt_en": "single green palm leaf glowing in morning light above a Dai village with cooking smoke cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢上摇",
+          "motion_en": "leaf trembling gently, smoke rising slowly in distance",
+          "subtitle_raw": "叫作“绿叶信”／象征光明与爱情",
+          "subtitle_lines": [
+            "叫作“绿叶信”",
+            "象征光明与爱情"
+          ],
+          "t2v_prompt": "single green palm leaf glowing in morning light above a Dai village with cooking smoke, leaf trembling gently, smoke rising slowly in distance, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 15,
+          "timestamp": "2:43–2:59",
+          "start_s": 163.0,
+          "end_s": 179.0,
+          "duration_s": 16.0,
+          "is_60s": true,
+          "narration": "元明之际，傣族人开始用自己的文字，刻写贝叶经。刻的不只是经典，还有历法、医药、法律，还有诗歌、故事和民族历史。",
+          "visual_zh": "藏经阁内整齐码放的贝叶经捆远景；老人教孩子认叶上纹路（背影）",
+          "prompt_zh": "藏经阁贝叶经捆与祖孙背影",
+          "prompt_en": "bundles of palm-leaf manuscripts in a temple library, grandfather and child from behind looking at a leaf, no readable text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "slow pan across manuscript bundles, warm dust in light beams",
+          "subtitle_raw": "刻经典也记历史／傣族的百科全书",
+          "subtitle_lines": [
+            "刻经典也记历史",
+            "傣族的百科全书"
+          ],
+          "t2v_prompt": "bundles of palm-leaf manuscripts in a temple library, grandfather and child from behind looking at a leaf, no readable text, slow pan across manuscript bundles, warm dust in light beams, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 16,
+          "timestamp": "2:59–3:10",
+          "start_s": 179.0,
+          "end_s": 190.0,
+          "duration_s": 11.0,
+          "is_60s": true,
+          "narration": "二零零八年，这门手艺列入了国家级非物质文化遗产。一片叶子，存住了几百年的字，靠的不是叶子金贵，是几代人，一刀一刀的用心。愿您手边的日子，也被这样用心对待。把这片“绿叶信”，转给家人吧。",
+          "visual_zh": "澜沧江暮色，傣寨佛塔剪影，老人背影捧叶望江",
+          "prompt_zh": "澜沧江暮色与捧叶老人背影",
+          "prompt_en": "elderly person from behind holding a palm leaf by the Lancang River at dusk, pagoda silhouette cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢拉远",
+          "motion_en": "slow pull-back, river reflecting golden dusk light, gentle breeze",
+          "subtitle_raw": "一片叶子／存住了几百年的字",
+          "subtitle_lines": [
+            "一片叶子",
+            "存住了几百年的字"
+          ],
+          "t2v_prompt": "elderly person from behind holding a palm leaf by the Lancang River at dusk, pagoda silhouette, slow pull-back, river reflecting golden dusk light, gentle breeze, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        }
+      ],
+      "tts_pronunciation_notes": "贝叶（bèi yè）、贝叶棕（bèi yè zōng）、戈兰（gē lán）、坦兰（tǎn lán）、傣（dǎi）、西双版纳（xī shuāng bǎn nà）、勐海（měng hǎi）、酸角（suān jiǎo）、芭蕉（bā jiāo）、鹦鹉（yīng wǔ）、阴干（yīn gān）、筴（cè，如用此字建议改“册”避免误读）、元明之际（yuán míng zhī jì）。年份“二零零八年”逐字读。",
+      "music_notes": "葫芦丝/巴乌独奏或傣族民歌改编的纯器乐，慢速、无唱词；传说段可加轻微鸟鸣环境声（非诵经录音）。音量压在旁白下 -18dB 左右。",
+      "titles": [
+        "一片叶子上的书，傣族人写了几百年｜贝叶经与绿叶信",
+        "不用纸不用墨，字刻在叶子上能存几百年",
+        "相传鹦鹉传信传出的“绿叶信”，后来成了非遗"
+      ],
+      "tags": [
+        "#贝叶经",
+        "#傣族文化",
+        "#西双版纳",
+        "#非物质文化遗产",
+        "#传统手艺",
+        "#历史故事",
+        "#中老年"
+      ],
+      "comment_hook": "您年轻时写过信吗？最远的一封信，寄去了哪里？",
+      "verification_notes": "- **史实**：工艺工序、元明之际傣文刻写、内容范围、2008 年国家级非遗（Ⅷ-142）、贝叶棕一次开花（《中国植物志》）、引种于佛寺旁。\n- **传说**：“绿叶信”（鹦鹉传信）、“渡河晒经”——旁白必须保留“相传/传说”，且明说“这是传说，不是史实”。\n- **争议**：南传佛教传入西双版纳年代（隋唐说 vs 14–15 世纪说）；“贝多罗/贝叶棕”名称混用；景真经库“84000 部”为象征数。\n- **不要在镜头前宣称**：贝叶经“千年不腐/永不褪色”（只能说保存得当可存数百年）；绿叶信为真实历史事件；哈尼族因牛皮受潮而无文字；任何“供奉/佩戴贝叶经有功效”类说法；不要展示可读的仿经文文字。\n\n---",
+      "shot_count_3min": 16,
+      "shot_count_60s": 11,
+      "char_count_60s": 222,
+      "char_count_3min": 730
+    },
+    {
+      "story_id": 2,
+      "title": "泼水节的来历：七位姑娘的传说",
+      "dialect": "stories_1_4",
+      "narration_60s": "泼水节泼的不是水，\n泼的是“去旧迎新”。\n每年四月中旬，\n云南傣族人过傣历新年，\n傣语叫“桑堪比迈”。\n清晨，人们盛装挑着清水，\n先去佛寺轻轻洒水，\n再向长辈献水祝福，\n然后才上街互相泼水。\n为什么泼水？有个古老的传说。\n相传魔王捧麻点达拉扎，\n调乱了日月节令，\n害得人间风雨不顺。\n他七个女儿大义灭亲，\n七姑娘灌醉父亲，\n套出了他的弱点。\n趁他熟睡，拔下他的头发，\n勒死了魔王。\n可魔头落地就起火，\n抱起来，火才熄。\n七姐妹只好轮流抱着，\n轮换时，用清水洗去污秽。\n乡亲们感念她们，\n就在新年泼水纪念。\n这是传说，道理却实在：\n旧年的不如意，洗掉它，\n新的一年，清清爽爽。\n转给家人，一起迎个新。",
+      "narration_3min": "泼水节泼的不是水，\n泼的是“去旧迎新”。\n每年四月中旬，\n云南西双版纳、德宏的傣族人，\n迎来一年最热闹的节日。\n这是傣历新年，\n傣语叫“桑堪比迈”。\n“桑堪”这个词，\n来自古印度的梵语，\n意思是太阳运转一周，\n新的一年开始了。\n泰国宋干节与它同源，\n二零二三年列入了联合国\n人类非物质文化遗产；\n傣族泼水节二零零六年\n已是我国国家级非遗。\n节日一般过三四天，\n讲究也很有意思：\n第一天，是旧年的最后一天；\n中间有一两天，叫“宛脑”，\n意思是“空日”，\n既不算旧年，也不算新年；\n最后一天，才是新年元旦，\n傣语叫“日子之王到来的日子”。\n古人过年，还给时间\n留了一条喘气的缝。\n节日清晨，家家沐浴盛装，\n挑着清水去佛寺，\n先轻轻洒水，洗去尘埃，\n再向长辈献水，送上祝福，\n然后才走上街头，\n互相泼水，笑成一片。\n先敬，后闹，\n这才是泼水节原来的样子。\n为什么要用泼水迎新呢？\n傣族有个流传很久的传说。\n相传很久以前，\n天上有个魔王，\n名叫捧麻点达拉扎，\n掌管日月星辰，\n却暴虐无道，\n把节令调得乱七八糟，\n人间白天黑夜不分，\n风不调，雨不顺，\n百姓没法过日子。\n箭射刀砍火烧，\n都伤不了他分毫。\n魔王有七个美丽的女儿，\n她们恨透了父亲的作为，\n暗中商量，要为民除害。\n一天夜里，七姑娘请父亲喝酒，\n趁他醉意试探着问：\n父王本领这么大，\n还有什么可怕的呢？\n魔王得意忘形，说出了秘密：\n我最怕有人拔下我的头发，\n勒我的脖子。\n七姑娘不动声色，\n继续劝酒，\n直灌得魔王头昏眼花，\n倒头睡得像死猪一样。\n她灵机一动，\n从父亲头上拔下一根头发，\n朝脖子上一勒，\n魔王的头，咕噜噜滚到地上。\n没想到，魔头一碰到地，\n就着起火来，\n像个火球，滚到哪里，\n就烧到哪里。\n六个姐姐闻声赶来，\n大姑娘急中生智，\n把魔头抱起来，火马上熄了。\n于是七姐妹轮流抱着魔头，\n每人抱一天，\n天上一天，地上一年。\n轮换的时候，\n大家向她身上泼清水，\n洗去污秽，也防魔头再起火。\n从此，傣家人为了纪念\n这七位大义灭亲的姑娘，\n每到新年，就互相泼水，\n互相祝福。\n这是传说，不是史实。\n学者说法也不止一种：\n或源于印度沐浴习俗，\n或本是稻作祈雨仪式。\n但水在傣家人心里，\n都是圣洁的。\n傣族谚语说：\n傣族跟着流水走。\n旧年的不如意，洗掉它；\n新的一年，清清爽爽，\n顺顺当当。\n把这份祝福，转给家人吧。",
+      "shots": [
+        {
+          "shot_id": 1,
+          "timestamp": "0:00–0:09",
+          "start_s": 0.0,
+          "end_s": 9.0,
+          "duration_s": 9.0,
+          "is_60s": true,
+          "narration": "泼水节泼的不是水，泼的是“去旧迎新”。每年四月中旬，云南傣族人迎来最热闹的节日。",
+          "visual_zh": "清晨澜沧江畔，傣族群众盛装挑水走向佛寺，背影远景，水花初起",
+          "prompt_zh": "傣族群众清晨挑水走向佛寺",
+          "prompt_en": "Dai villagers in festive clothing carrying water toward a temple at dawn, backs, wide shot cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "slow push-in, people walking gently, water glinting in buckets",
+          "subtitle_raw": "泼水节泼的不是水／泼的是去旧迎新",
+          "subtitle_lines": [
+            "泼水节泼的不是水",
+            "泼的是去旧迎新"
+          ],
+          "t2v_prompt": "Dai villagers in festive clothing carrying water toward a temple at dawn, backs, wide shot, slow push-in, people walking gently, water glinting in buckets, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 2,
+          "timestamp": "0:09–0:21",
+          "start_s": 9.0,
+          "end_s": 21.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "这是傣历新年，傣语叫“桑堪比迈”。“桑堪”来自梵语，意思是太阳运转一周，新的一年开始了。",
+          "visual_zh": "太阳从山后升起，稻田与竹楼镀上金光，江面反光",
+          "prompt_zh": "傣寨稻田日出",
+          "prompt_en": "sunrise over Dai rice fields and bamboo houses, golden light on river cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢上摇",
+          "motion_en": "sun rising slowly, mist lifting over fields",
+          "subtitle_raw": "傣历新年／桑堪比迈",
+          "subtitle_lines": [
+            "傣历新年",
+            "桑堪比迈"
+          ],
+          "t2v_prompt": "sunrise over Dai rice fields and bamboo houses, golden light on river, sun rising slowly, mist lifting over fields, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 3,
+          "timestamp": "0:21–0:33",
+          "start_s": 21.0,
+          "end_s": 33.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "泰国宋干节与它同源，二零二三年列入联合国人类非遗；傣族泼水节二零零六年已列入我国国家级非遗。",
+          "visual_zh": "东南亚街景远景人们泼水（不出现国旗文字），转回版纳村寨",
+          "prompt_zh": "东南亚泼水节街景远景",
+          "prompt_en": "Southeast Asian water festival street scene, joyful crowd splashing water, distant view, no flags no text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "water arcs sparkling in sunlight, crowd moving gently",
+          "subtitle_raw": "同源的节日／走遍东南亚",
+          "subtitle_lines": [
+            "同源的节日",
+            "走遍东南亚"
+          ],
+          "t2v_prompt": "Southeast Asian water festival street scene, joyful crowd splashing water, distant view, no flags no text, water arcs sparkling in sunlight, crowd moving gently, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 4,
+          "timestamp": "0:33–0:48",
+          "start_s": 33.0,
+          "end_s": 48.0,
+          "duration_s": 15.0,
+          "is_60s": false,
+          "narration": "节日过三四天：第一天是旧年最后一天，中间有“空日”，最后一天才是新年元旦，“日子之王到来的日子”。",
+          "visual_zh": "三段式光影：暮色村寨→静谧清晨空巷→朝阳下盛装人群",
+          "prompt_zh": "村寨从暮色到朝阳",
+          "prompt_en": "Dai village transitioning from dusk to quiet dawn to festive morning light cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢横移",
+          "motion_en": "light changing slowly from dusk to dawn, gentle activity beginning",
+          "subtitle_raw": "中间还有“空日”／给时间喘口气",
+          "subtitle_lines": [
+            "中间还有“空日”",
+            "给时间喘口气"
+          ],
+          "t2v_prompt": "Dai village transitioning from dusk to quiet dawn to festive morning light, light changing slowly from dusk to dawn, gentle activity beginning, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 5,
+          "timestamp": "0:48–1:02",
+          "start_s": 48.0,
+          "end_s": 62.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "节日清晨，家家沐浴盛装，挑着清水去佛寺，先轻轻洒水，再向长辈献水，然后才上街互相泼水。先敬，后闹。",
+          "visual_zh": "佛寺台阶前清水轻洒（无佛像特写）；年轻人双手捧水向老人背影献水",
+          "prompt_zh": "佛寺前轻洒清水与献水",
+          "prompt_en": "clear water sprinkled on temple steps, young people offering water to elders from behind, droplets sparkling, no statue close-up cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "推近至水花",
+          "motion_en": "water droplets sparkling and falling slowly, gentle hand movements",
+          "subtitle_raw": "先轻轻洒水／再向长辈献水",
+          "subtitle_lines": [
+            "先轻轻洒水",
+            "再向长辈献水"
+          ],
+          "t2v_prompt": "clear water sprinkled on temple steps, young people offering water to elders from behind, droplets sparkling, no statue close-up, water droplets sparkling and falling slowly, gentle hand movements, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 6,
+          "timestamp": "1:02–1:14",
+          "start_s": 62.0,
+          "end_s": 74.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "为什么要用泼水迎新呢？傣族有个流传很久的传说。相传天上有个魔王，名叫捧麻点达拉扎，掌管日月星辰，却暴虐无道。",
+          "visual_zh": "乌云压境的古代山野，日月同辉的异象天空，村寨剪影（不出现魔王正脸特写）",
+          "prompt_zh": "乌云下节令混乱的山野",
+          "prompt_en": "storm clouds over ancient Dai landscape, sun and moon in a troubled sky, village silhouettes cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "clouds churning slowly, light flickering uneasily",
+          "subtitle_raw": "相传有个魔王／调乱了日月节令",
+          "subtitle_lines": [
+            "相传有个魔王",
+            "调乱了日月节令"
+          ],
+          "t2v_prompt": "storm clouds over ancient Dai landscape, sun and moon in a troubled sky, village silhouettes, clouds churning slowly, light flickering uneasily, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 7,
+          "timestamp": "1:14–1:26",
+          "start_s": 74.0,
+          "end_s": 86.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "他把节令调得乱七八糟，人间风不调雨不顺。箭射他火星乱飞，刀砍他叮当一声，火烧他反而哈哈大笑。",
+          "visual_zh": "干裂田地与狂风卷叶；远处火光与黑影剪影",
+          "prompt_zh": "干旱田地与远处火光",
+          "prompt_en": "cracked dry rice fields, wind-blown leaves, distant fire glow and dark silhouette cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "dust and leaves swirling, heat shimmer over dry earth",
+          "subtitle_raw": "风不调雨不顺／百姓没法过日子",
+          "subtitle_lines": [
+            "风不调雨不顺",
+            "百姓没法过日子"
+          ],
+          "t2v_prompt": "cracked dry rice fields, wind-blown leaves, distant fire glow and dark silhouette, dust and leaves swirling, heat shimmer over dry earth, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 8,
+          "timestamp": "1:26–1:39",
+          "start_s": 86.0,
+          "end_s": 99.0,
+          "duration_s": 13.0,
+          "is_60s": true,
+          "narration": "魔王有七个美丽的女儿，她们恨透了父亲的作为，暗中商量，要为民除害。",
+          "visual_zh": "七位傣族姑娘背影立于江边暮色中，长发垂肩，剪影",
+          "prompt_zh": "七位姑娘江边背影剪影",
+          "prompt_en": "seven Dai girls from behind by a river at dusk, long hair, silhouettes cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "hair and skirts moving in evening breeze, river flowing",
+          "subtitle_raw": "七个女儿／决心为民除害",
+          "subtitle_lines": [
+            "七个女儿",
+            "决心为民除害"
+          ],
+          "t2v_prompt": "seven Dai girls from behind by a river at dusk, long hair, silhouettes, hair and skirts moving in evening breeze, river flowing, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 9,
+          "timestamp": "1:39–1:53",
+          "start_s": 99.0,
+          "end_s": 113.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "一天夜里，七姑娘请父亲喝酒，趁他醉意试探着问：还有什么可怕的呢？魔王得意忘形，说出了秘密。",
+          "visual_zh": "古代宫室烛光，少女背影斟酒，高大身影伏案（剪影，不露正脸）",
+          "prompt_zh": "烛光下斟酒的少女背影",
+          "prompt_en": "young girl from behind pouring wine by candlelight, large shadowy figure slumped at table, silhouettes only cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定微推",
+          "motion_en": "candle flames flickering, slow pouring motion",
+          "subtitle_raw": "七姑娘灌醉父亲／套出了弱点",
+          "subtitle_lines": [
+            "七姑娘灌醉父亲",
+            "套出了弱点"
+          ],
+          "t2v_prompt": "young girl from behind pouring wine by candlelight, large shadowy figure slumped at table, silhouettes only, candle flames flickering, slow pouring motion, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 10,
+          "timestamp": "1:53–2:03",
+          "start_s": 113.0,
+          "end_s": 123.0,
+          "duration_s": 10.0,
+          "is_60s": true,
+          "narration": "我最怕有人拔下我的头发，勒我的脖子。七姑娘继续劝酒，直灌得魔王倒头大睡。",
+          "visual_zh": "酒盏特写、烛火摇曳；长发垂落的剪影（含蓄，不拍勒颈动作特写）",
+          "prompt_zh": "酒盏与烛火特写",
+          "prompt_en": "wine cup and candlelight close-up, long hair silhouette in soft shadow cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定",
+          "motion_en": "candle flame swaying, shadows breathing slowly",
+          "subtitle_raw": "弱点是自己的头发",
+          "subtitle_lines": [
+            "弱点是自己的头发"
+          ],
+          "t2v_prompt": "wine cup and candlelight close-up, long hair silhouette in soft shadow, candle flame swaying, shadows breathing slowly, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 11,
+          "timestamp": "2:03–2:15",
+          "start_s": 123.0,
+          "end_s": 135.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "她拔下一根头发，勒死了魔王。没想到魔头落地就起火，像火球滚到哪里烧到哪里。",
+          "visual_zh": "夜空下火球滚过山坡的远景，火光映红云层（不出现血腥画面）",
+          "prompt_zh": "火球滚过山坡远景",
+          "prompt_en": "ball of fire rolling down a dark hillside in the distance, red glow on clouds, no gore cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "跟随横移",
+          "motion_en": "fireball rolling slowly, embers drifting upward",
+          "subtitle_raw": "魔头落地起火／滚到哪里烧到哪里",
+          "subtitle_lines": [
+            "魔头落地起火",
+            "滚到哪里烧到哪里"
+          ],
+          "t2v_prompt": "ball of fire rolling down a dark hillside in the distance, red glow on clouds, no gore, fireball rolling slowly, embers drifting upward, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 12,
+          "timestamp": "2:15–2:28",
+          "start_s": 135.0,
+          "end_s": 148.0,
+          "duration_s": 13.0,
+          "is_60s": true,
+          "narration": "大姑娘把魔头抱起来，火马上熄了。七姐妹轮流抱着，每人抱一天，天上一天，地上一年。",
+          "visual_zh": "姑娘背影怀抱微光圆球，火光渐熄，星空下轮换的身影",
+          "prompt_zh": "怀抱微光的姑娘背影",
+          "prompt_en": "girl from behind cradling a softly glowing orb as flames fade, starry sky cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢环绕",
+          "motion_en": "glow dimming gently, stars twinkling, slow rotation",
+          "subtitle_raw": "抱起来火才熄／七姐妹轮流抱着",
+          "subtitle_lines": [
+            "抱起来火才熄",
+            "七姐妹轮流抱着"
+          ],
+          "t2v_prompt": "girl from behind cradling a softly glowing orb as flames fade, starry sky, glow dimming gently, stars twinkling, slow rotation, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 13,
+          "timestamp": "2:28–2:38",
+          "start_s": 148.0,
+          "end_s": 158.0,
+          "duration_s": 10.0,
+          "is_60s": true,
+          "narration": "轮换时，大家向她身上泼清水，洗去污秽，也防魔头再起火。从此每到新年，傣家人互相泼水，互相祝福。",
+          "visual_zh": "清水泼洒在姑娘肩头，水珠在晨光中晶莹，转场至今日村寨泼水",
+          "prompt_zh": "清水泼洒水珠晶莹",
+          "prompt_en": "clear water splashing gently over shoulders, sparkling droplets in morning light cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "推近水珠后拉远",
+          "motion_en": "droplets flying in slow motion, sunlight refracting",
+          "subtitle_raw": "轮换时泼清水／洗去污秽",
+          "subtitle_lines": [
+            "轮换时泼清水",
+            "洗去污秽"
+          ],
+          "t2v_prompt": "clear water splashing gently over shoulders, sparkling droplets in morning light, droplets flying in slow motion, sunlight refracting, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 14,
+          "timestamp": "2:38–2:49",
+          "start_s": 158.0,
+          "end_s": 169.0,
+          "duration_s": 11.0,
+          "is_60s": false,
+          "narration": "这是传说，不是史实。学者说法不止一种：源于印度沐浴，或本是稻作祈雨。",
+          "visual_zh": "恒河晨雾远景与版纳稻田祈雨意象并置（无人物特写）",
+          "prompt_zh": "河流晨雾与稻田",
+          "prompt_en": "misty great river at dawn and green rice terraces under rain clouds cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "mist drifting over river, rain clouds gathering slowly",
+          "subtitle_raw": "这是传说／说法不止一种",
+          "subtitle_lines": [
+            "这是传说",
+            "说法不止一种"
+          ],
+          "t2v_prompt": "misty great river at dawn and green rice terraces under rain clouds, mist drifting over river, rain clouds gathering slowly, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 15,
+          "timestamp": "2:49–2:59",
+          "start_s": 169.0,
+          "end_s": 179.0,
+          "duration_s": 10.0,
+          "is_60s": true,
+          "narration": "但水在傣家人心里都是圣洁的。傣族谚语说：傣族跟着流水走。",
+          "visual_zh": "老人双手捧水特写，澜沧江奔流，竹楼临水而建",
+          "prompt_zh": "老人捧水与澜沧江",
+          "prompt_en": "elderly Dai hands cupping clear water, Lancang River flowing past bamboo houses cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定后拉远",
+          "motion_en": "water trickling through fingers, river flowing steadily",
+          "subtitle_raw": "傣族跟着流水走",
+          "subtitle_lines": [
+            "傣族跟着流水走"
+          ],
+          "t2v_prompt": "elderly Dai hands cupping clear water, Lancang River flowing past bamboo houses, water trickling through fingers, river flowing steadily, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 16,
+          "timestamp": "2:59–3:10",
+          "start_s": 179.0,
+          "end_s": 190.0,
+          "duration_s": 11.0,
+          "is_60s": true,
+          "narration": "旧年的不如意，洗掉它；新的一年，清清爽爽，顺顺当当。把这份祝福，转给家人吧。",
+          "visual_zh": "夕阳下街头泼水欢笑远景，彩色傣装，水花如虹",
+          "prompt_zh": "夕阳街头泼水欢笑远景",
+          "prompt_en": "joyful water splashing street scene at sunset, colorful Dai clothing, water arcs like rainbows, wide shot cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢拉远升起",
+          "motion_en": "slow pull-back and rise, water sparkling in golden light",
+          "subtitle_raw": "清清爽爽／顺顺当当",
+          "subtitle_lines": [
+            "清清爽爽",
+            "顺顺当当"
+          ],
+          "t2v_prompt": "joyful water splashing street scene at sunset, colorful Dai clothing, water arcs like rainbows, wide shot, slow pull-back and rise, water sparkling in golden light, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        }
+      ],
+      "tts_pronunciation_notes": "桑堪比迈（sāng kān bǐ mài）、宛脑（wǎn nǎo）、麦帕雅宛玛（mài pà yǎ wǎn mǎ）、捧麻点达拉扎（pěng má diǎn dá lā zhā，逐字慢读）、宋干节（sòng gān jié）、傣历（dǎi lì）、德宏（dé hóng）、澜沧江（lán cāng jiāng）、盛装（shèng zhuāng）、斟酒（zhēn jiǔ，如用）。年份逐字读。",
+      "music_notes": "象脚鼓+葫芦丝的轻快民乐（纯器乐），传说段转低沉弦乐/鼓点，结尾回到明快；避免使用真实诵经或仪式录音。",
+      "titles": [
+        "泼水节为什么泼水？七位姑娘大义灭亲的传说",
+        "泼水节有“空日”：古人给时间留了条缝",
+        "先敬后闹，这才是泼水节原来的样子"
+      ],
+      "tags": [
+        "#泼水节",
+        "#傣族",
+        "#西双版纳",
+        "#傣历新年",
+        "#民俗故事",
+        "#非物质文化遗产",
+        "#中老年"
+      ],
+      "comment_hook": "您去过泼水节吗？是被泼得最惨，还是泼得最欢的那个？",
+      "verification_notes": "- **史实**：傣历新年属性与节期结构（宛多桑堪/宛脑/麦帕雅宛玛）、saṃkrānti 词源、2006 年国家级非遗Ⅹ-8、2023 年泰国宋干节入选 UNESCO 人类非遗代表作、1962 年周恩来在版纳过泼水节。\n- **传说**：捧麻点达拉扎与七女儿——旁白保留“相传/传说/这是传说，不是史实”；版本差异（傣王七女说）不展开。\n- **争议**：起源诸说（印度沐浴/祈雨/泼寒胡戏）无定论；传入云南年代无定论。\n- **不要宣称**：“泼水节申遗成功”而不分主体（UNESCO 的是泰国宋干节）；泼水能“洗去罪恶/带来好运”作功效断言（只能说“人们以此表达祝福/象征去旧迎新”）；魔王故事为真实历史；画面避免勒颈、斩首特写与血腥，魔王不露正脸。\n\n---",
+      "shot_count_3min": 16,
+      "shot_count_60s": 11,
+      "char_count_60s": 231,
+      "char_count_3min": 760
+    },
+    {
+      "story_id": 3,
+      "title": "景真八角亭：一顶帽子变成的建筑",
+      "dialect": "stories_1_4",
+      "narration_60s": "一座亭子，怎么长得像一顶帽子？\n在西双版纳勐海的景真村，\n山丘上有座八角亭，\n建于清朝康熙年间，\n一七零一年，距今三百多年。\n它其实不是歇脚的凉亭，\n是当地佛寺的戒堂，\n僧人们曾在这里议事、学习。\n亭子高约十五米，\n亭身八个大面、三十一个小面，\n墙上镶着彩色玻璃，\n阳光一照，金光闪闪。\n屋顶更奇特，\n一层层小屋顶叠上去，\n逐级收拢，像一朵花，\n又像一顶撑开的伞。\n当地相传，它是仿照\n一顶金丝台帽建的，\n傣族工匠把敬意，\n做成了建筑的样子。\n一八五三年，佛寺被毁，\n唯独这座亭子保存下来。\n三百多年，工匠的名字\n没有留下来，手艺留下来了。\n慢工出细活，\n转给家人，慢慢看。",
+      "narration_3min": "一座亭子，怎么长得像一顶帽子？\n在云南西双版纳，\n勐海县的景真村，\n一座小山丘上，\n立着一座奇怪的亭子。\n它叫景真八角亭，\n建于清朝康熙四十年，\n也就是一七零一年，\n距今三百二十多年。\n先说清一件事：\n它不是游人歇脚的凉亭。\n它是景真佛寺的戒堂，\n傣语叫“窝苏”，\n是僧人们诵经、忏悔、\n议事的地方。\n规模不大，地位却重要，\n所以才修得这样讲究。\n亭子通高约十五米，\n相当于五层楼。\n下半截是砖砌的，\n亭身有八个大面，\n又折出三十一个小面、\n三十二个棱角，\n四面都开着门。\n墙面上，用金银粉印着\n花卉和动物的图案，\n还镶嵌了彩色玻璃。\n太阳一照，\n整个亭子金光闪闪，\n老远就能看见。\n最奇特的是屋顶。\n它不是一整片大屋顶，\n而是八个方向，\n一组组小屋顶层层叠上去，\n越往上越小，\n最后收拢成一个尖顶。\n像把许多小房子，\n摞成了一座小山；\n远看像一朵开在山上的花，\n又像一顶撑开的伞。\n亭顶立着一根长长的亭刹，\n铁杆外包着银制的花卉，\n檐角挂着小铃，\n风一吹，叮当作响。\n为什么修成这个样子？\n当地有个流传很久的说法。\n相传，这座亭子，\n是仿照一顶金丝台帽建的。\n傣族工匠把心中的敬意，\n做成了建筑的样子。\n这是相传的说法，\n没有确切的文字证据。\n还有别的传说：\n有人说它是龙宫里\n移到山上来的宝亭；\n也有人说，设计它的，\n是一位远道而来的汉族客人，\n中途有事返乡，\n托傣族朋友把亭子建完，\n竣工时寄来一块地毯，\n铺进亭里，尺寸严丝合缝。\n传说归传说，\n有据可查的是它的命运。\n一八五三年，\n景真佛寺遭到毁坏，\n整座寺院，只剩这座戒堂。\n后来佛寺在旁边重建，\n金碧辉煌，\n可最老的那一部分，\n还是这座三百多年的亭子。\n一九七八年和一九九三年，\n它经历了两次维修；\n一九八八年，\n列入全国重点文物保护单位。\n这座亭子，\n融合了傣族的手艺、\n东南亚的屋顶形制，\n也带着汉族建筑的影子。\n三种风格，在一座小亭子上，\n和和气气地住在了一起。\n建造它的工匠，\n名字没有留下来。\n可他们一砖一瓦、\n一层一层的用心，\n在山丘上站了三百多年。\n老祖宗的手艺，\n讲究的是慢工出细活。\n愿您做事不急不躁，\n把日子过得精细、安稳。\n把这座八角亭，转给家人看看。",
+      "shots": [
+        {
+          "shot_id": 1,
+          "timestamp": "0:00–0:10",
+          "start_s": 0.0,
+          "end_s": 10.0,
+          "duration_s": 10.0,
+          "is_60s": true,
+          "narration": "一座亭子，怎么长得像一顶帽子？在西双版纳勐海景真村，山丘上立着一座奇怪的亭子。",
+          "visual_zh": "山丘上八角亭全景，层层重檐，热带绿树环绕，村寨在下",
+          "prompt_zh": "山丘上的八角亭全景",
+          "prompt_en": "octagonal pavilion with layered eaves on a green hill above a Dai village, tropical trees, wide shot cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "slow push-in, leaves swaying, morning mist drifting",
+          "subtitle_raw": "亭子怎么像一顶帽子",
+          "subtitle_lines": [
+            "亭子怎么像一顶帽子"
+          ],
+          "t2v_prompt": "octagonal pavilion with layered eaves on a green hill above a Dai village, tropical trees, wide shot, slow push-in, leaves swaying, morning mist drifting, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 2,
+          "timestamp": "0:10–0:24",
+          "start_s": 10.0,
+          "end_s": 24.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "它叫景真八角亭，建于康熙四十年，一七零一年，距今三百二十多年。",
+          "visual_zh": "清代山野意象：工匠背影在脚手架上砌砖搭木，历史场景",
+          "prompt_zh": "清代工匠建造八角亭背影",
+          "prompt_en": "Qing dynasty craftsmen from behind building an octagonal pavilion on scaffolding, historical scene cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "workers moving slowly, ropes and timber shifting gently",
+          "subtitle_raw": "建于一七零一年／三百多年了",
+          "subtitle_lines": [
+            "建于一七零一年",
+            "三百多年了"
+          ],
+          "t2v_prompt": "Qing dynasty craftsmen from behind building an octagonal pavilion on scaffolding, historical scene, workers moving slowly, ropes and timber shifting gently, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 3,
+          "timestamp": "0:24–0:37",
+          "start_s": 24.0,
+          "end_s": 37.0,
+          "duration_s": 13.0,
+          "is_60s": true,
+          "narration": "它不是歇脚的凉亭，是景真佛寺的戒堂，傣语叫“窝苏”，是僧人们诵经、忏悔、议事的地方。",
+          "visual_zh": "亭内木柱与光影空镜，蒲团与矮桌，无人物特写",
+          "prompt_zh": "戒堂内部光影空镜",
+          "prompt_en": "wooden pillars and soft light patterns inside an octagonal ordination hall, empty serene space cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "light beams shifting slowly, dust motes floating",
+          "subtitle_raw": "它其实是戒堂／议事学习的地方",
+          "subtitle_lines": [
+            "它其实是戒堂",
+            "议事学习的地方"
+          ],
+          "t2v_prompt": "wooden pillars and soft light patterns inside an octagonal ordination hall, empty serene space, light beams shifting slowly, dust motes floating, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 4,
+          "timestamp": "0:37–0:51",
+          "start_s": 37.0,
+          "end_s": 51.0,
+          "duration_s": 14.0,
+          "is_60s": false,
+          "narration": "亭子通高约十五米，相当于五层楼。亭身八个大面、三十一个小面、三十二个棱角，四面开门。",
+          "visual_zh": "低角度仰拍亭身折面与四门，人物背影作比例参照",
+          "prompt_zh": "仰拍八角亭折面亭身",
+          "prompt_en": "low angle view of the faceted octagonal pavilion body with doors on four sides, tiny human silhouette for scale cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢上摇",
+          "motion_en": "slow tilt up revealing layered structure",
+          "subtitle_raw": "八个大面／三十一个小面",
+          "subtitle_lines": [
+            "八个大面",
+            "三十一个小面"
+          ],
+          "t2v_prompt": "low angle view of the faceted octagonal pavilion body with doors on four sides, tiny human silhouette for scale, slow tilt up revealing layered structure, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 5,
+          "timestamp": "0:51–1:05",
+          "start_s": 51.0,
+          "end_s": 65.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "墙面上金银粉印着花卉动物图案，还镶嵌彩色玻璃。太阳一照，金光闪闪，老远就能看见。",
+          "visual_zh": "墙面彩玻与金粉图案特写，阳光折射（图案抽象，无文字）",
+          "prompt_zh": "彩色玻璃与金粉图案特写",
+          "prompt_en": "colorful glass inlay and gold floral patterns on pavilion wall, sunlight refracting, abstract motifs, no text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定微推",
+          "motion_en": "light sparkles moving across glass inlays",
+          "subtitle_raw": "镶着彩色玻璃／阳光下金光闪闪",
+          "subtitle_lines": [
+            "镶着彩色玻璃",
+            "阳光下金光闪闪"
+          ],
+          "t2v_prompt": "colorful glass inlay and gold floral patterns on pavilion wall, sunlight refracting, abstract motifs, no text, light sparkles moving across glass inlays, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 6,
+          "timestamp": "1:05–1:20",
+          "start_s": 65.0,
+          "end_s": 80.0,
+          "duration_s": 15.0,
+          "is_60s": true,
+          "narration": "最奇特的是屋顶：八个方向，一组组小屋顶层层叠上去，越往上越小，收拢成尖顶。像小房子摞成小山，又像撑开的伞。",
+          "visual_zh": "屋顶层层小悬山顶特写，瓦面如鱼鳞，脊饰禽兽陶饰",
+          "prompt_zh": "层层小屋顶特写",
+          "prompt_en": "layers of small gabled roofs stacked into a conical spire, fish-scale tiles, ceramic ridge ornaments cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "环绕上升",
+          "motion_en": "slow rising arc around the layered roof, clouds drifting",
+          "subtitle_raw": "一层层小屋顶／叠成了尖顶",
+          "subtitle_lines": [
+            "一层层小屋顶",
+            "叠成了尖顶"
+          ],
+          "t2v_prompt": "layers of small gabled roofs stacked into a conical spire, fish-scale tiles, ceramic ridge ornaments, slow rising arc around the layered roof, clouds drifting, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 7,
+          "timestamp": "1:20–1:32",
+          "start_s": 80.0,
+          "end_s": 92.0,
+          "duration_s": 12.0,
+          "is_60s": false,
+          "narration": "亭顶立着长长的亭刹，铁杆包银制花卉，檐角挂小铃，风一吹叮当作响。",
+          "visual_zh": "亭刹与檐铃特写，蓝天背景，飞鸟掠过",
+          "prompt_zh": "亭刹与檐铃特写",
+          "prompt_en": "silver floral finial spire and small eave bells against blue sky, birds flying past cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定",
+          "motion_en": "bells swaying gently, birds crossing the sky",
+          "subtitle_raw": "亭刹包银花／风吹铃响",
+          "subtitle_lines": [
+            "亭刹包银花",
+            "风吹铃响"
+          ],
+          "t2v_prompt": "silver floral finial spire and small eave bells against blue sky, birds flying past, bells swaying gently, birds crossing the sky, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 8,
+          "timestamp": "1:32–1:48",
+          "start_s": 92.0,
+          "end_s": 108.0,
+          "duration_s": 16.0,
+          "is_60s": true,
+          "narration": "为什么修成这样？相传，它是仿照一顶金丝台帽建的。傣族工匠把敬意，做成了建筑的样子。",
+          "visual_zh": "金色织锦台帽意象与亭子轮廓叠化（帽子静物，不出现人物佩戴特写）",
+          "prompt_zh": "金丝台帽静物与亭影",
+          "prompt_en": "golden brocade ceremonial hat as still life beside a pavilion silhouette at dusk, no people cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "warm light glinting on golden threads, gentle fade",
+          "subtitle_raw": "相传仿金丝台帽而建",
+          "subtitle_lines": [
+            "相传仿金丝台帽而建"
+          ],
+          "t2v_prompt": "golden brocade ceremonial hat as still life beside a pavilion silhouette at dusk, no people, warm light glinting on golden threads, gentle fade, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 9,
+          "timestamp": "1:48–2:01",
+          "start_s": 108.0,
+          "end_s": 121.0,
+          "duration_s": 13.0,
+          "is_60s": false,
+          "narration": "这是相传，没有确切证据。还有别的传说：龙宫移来的宝亭；汉族客人设计、寄来地毯严丝合缝。",
+          "visual_zh": "江河云雾中亭影如浮于水上；地毯铺入亭内地面的俯拍（图案抽象）",
+          "prompt_zh": "云雾江面上的亭影",
+          "prompt_en": "pavilion silhouette floating in river mist like a palace treasure, dreamlike cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢横移",
+          "motion_en": "mist flowing around the pavilion, water shimmering",
+          "subtitle_raw": "传说还有好几种",
+          "subtitle_lines": [
+            "传说还有好几种"
+          ],
+          "t2v_prompt": "pavilion silhouette floating in river mist like a palace treasure, dreamlike, mist flowing around the pavilion, water shimmering, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 10,
+          "timestamp": "2:01–2:17",
+          "start_s": 121.0,
+          "end_s": 137.0,
+          "duration_s": 16.0,
+          "is_60s": true,
+          "narration": "有据可查的是它的命运。一八五三年，景真佛寺被毁，整座寺院只剩这座戒堂。",
+          "visual_zh": "风雨中孤亭，远处残垣意象（克制，不拍战乱血腥），雨后天光",
+          "prompt_zh": "风雨后孤亭与残垣远景",
+          "prompt_en": "lone octagonal pavilion after storm, distant ruined walls, clearing sky, somber mood cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢拉远",
+          "motion_en": "clouds parting slowly, light returning over the hill",
+          "subtitle_raw": "一八五三年寺毁／唯独亭子留存",
+          "subtitle_lines": [
+            "一八五三年寺毁",
+            "唯独亭子留存"
+          ],
+          "t2v_prompt": "lone octagonal pavilion after storm, distant ruined walls, clearing sky, somber mood, clouds parting slowly, light returning over the hill, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 11,
+          "timestamp": "2:17–2:31",
+          "start_s": 137.0,
+          "end_s": 151.0,
+          "duration_s": 14.0,
+          "is_60s": false,
+          "narration": "后来佛寺在旁边重建，金碧辉煌，可最老的部分还是这座亭子。两次维修，一九八八年列入全国重点文物保护单位。",
+          "visual_zh": "新佛寺金顶与古亭同框，工匠背影修缮屋面",
+          "prompt_zh": "新寺与古亭同框修缮场景",
+          "prompt_en": "newly rebuilt golden Dai temple beside the ancient octagonal pavilion, craftsmen from behind repairing roof tiles cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "gentle repair movements, sunlight sweeping across roofs",
+          "subtitle_raw": "一九八八年／列入全国重点文保",
+          "subtitle_lines": [
+            "一九八八年",
+            "列入全国重点文保"
+          ],
+          "t2v_prompt": "newly rebuilt golden Dai temple beside the ancient octagonal pavilion, craftsmen from behind repairing roof tiles, gentle repair movements, sunlight sweeping across roofs, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 12,
+          "timestamp": "2:31–2:45",
+          "start_s": 151.0,
+          "end_s": 165.0,
+          "duration_s": 14.0,
+          "is_60s": false,
+          "narration": "它融合傣族手艺、东南亚屋顶形制，也带汉族建筑影子。三种风格，和和气气住在一起。",
+          "visual_zh": "亭子与远山稻田同框，暮色，傣寨炊烟",
+          "prompt_zh": "远山稻田与八角亭暮色",
+          "prompt_en": "distant mountains, rice fields and octagonal pavilion in one frame at dusk, cooking smoke rising cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢拉远",
+          "motion_en": "smoke curling upward, light fading warmly",
+          "subtitle_raw": "三种风格／和气地住在一起",
+          "subtitle_lines": [
+            "三种风格",
+            "和气地住在一起"
+          ],
+          "t2v_prompt": "distant mountains, rice fields and octagonal pavilion in one frame at dusk, cooking smoke rising, smoke curling upward, light fading warmly, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 13,
+          "timestamp": "2:45–2:58",
+          "start_s": 165.0,
+          "end_s": 178.0,
+          "duration_s": 13.0,
+          "is_60s": true,
+          "narration": "建造它的工匠，名字没有留下来。可他们一砖一瓦的用心，在山丘上站了三百多年。",
+          "visual_zh": "老工匠背影抚摸砖墙，夕阳镀金边，菩提树影",
+          "prompt_zh": "老工匠背影抚摸古亭砖墙",
+          "prompt_en": "elderly craftsman from behind touching the ancient brick wall, golden sunset rim light, bodhi tree shade cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定微推",
+          "motion_en": "hand moving slowly over bricks, leaves rustling",
+          "subtitle_raw": "工匠无名／手艺留了三百年",
+          "subtitle_lines": [
+            "工匠无名",
+            "手艺留了三百年"
+          ],
+          "t2v_prompt": "elderly craftsman from behind touching the ancient brick wall, golden sunset rim light, bodhi tree shade, hand moving slowly over bricks, leaves rustling, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 14,
+          "timestamp": "2:58–3:10",
+          "start_s": 178.0,
+          "end_s": 190.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "老祖宗的手艺，讲究慢工出细活。愿您做事不急不躁，把日子过得精细、安稳。把这座八角亭，转给家人看看。",
+          "visual_zh": "清晨薄雾中八角亭，山下村寨苏醒，镜头升起收尾",
+          "prompt_zh": "晨雾中的八角亭与村寨",
+          "prompt_en": "octagonal pavilion in morning mist above an awakening Dai village, soft golden light cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢升起拉远",
+          "motion_en": "mist thinning, village lights fading as sun rises",
+          "subtitle_raw": "慢工出细活／日子精细安稳",
+          "subtitle_lines": [
+            "慢工出细活",
+            "日子精细安稳"
+          ],
+          "t2v_prompt": "octagonal pavilion in morning mist above an awakening Dai village, soft golden light, mist thinning, village lights fading as sun rises, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        }
+      ],
+      "tts_pronunciation_notes": "景真（jǐng zhēn）、勐海（měng hǎi）、勐遮（měng zhē）、戒堂（jiè táng）、窝苏（wō sū）、亭刹（tíng chà）、须弥座（xū mí zuò，如用）、悬山顶（xuán shān dǐng）、金丝台帽（jīn sī tái mào）、流沙河（liú shā hé）。年份“一七零一/一八五三/一九八八”逐字读。",
+      "music_notes": "巴乌/葫芦丝慢板+轻弦乐，建筑巡游感；传说段可加极轻风铃声（环境音，非仪式录音）。",
+      "titles": [
+        "三百多年的八角亭，相传是照着一顶帽子建的",
+        "它叫“亭”其实是戒堂：景真八角亭的真身",
+        "整座寺毁了，唯独这座亭子站了三百年"
+      ],
+      "tags": [
+        "#景真八角亭",
+        "#西双版纳",
+        "#古建筑",
+        "#傣族文化",
+        "#全国重点文物保护单位",
+        "#历史故事",
+        "#中老年"
+      ],
+      "comment_hook": "您见过“名不副实”的老建筑吗？比如叫塔其实是亭、叫亭其实是堂的？",
+      "verification_notes": "- **史实**：1701 年始建、戒堂功能、15.42 米通高、八大面/31 小面/32 棱角、1853 年寺毁亭存、1978/1993 年维修、1988 年第三批全国重点文保（3-124）。\n- **传说**：金丝台帽说、龙宫移亭说、汉族客人+地毯说、镇黄蜂说——旁白只取台帽说并标“相传”，且明说无确切证据。\n- **争议/口径不一**：屋顶十层 vs 十一层；通高 15.42 米（文物）vs 21 米（旅游宣传）；“南传三大经典建筑”并称为通俗说法，非官方排名。\n- **不要宣称**：“31 个斜面镶玻璃”“21 米高”“84000 部贝叶经藏于亭中”为实数；亭子供奉/参观有任何功效；不要生成带可读匾额文字的画面；亭内如有造像，不作特写。\n\n---",
+      "shot_count_3min": 14,
+      "shot_count_60s": 9,
+      "char_count_60s": 227,
+      "char_count_3min": 727
+    },
+    {
+      "story_id": 4,
+      "title": "两颗佛牙，两座城市",
+      "dialect": "stories_1_4",
+      "narration_60s": "世界上有两颗最有名的佛牙，\n一颗在斯里兰卡，一颗在北京。\n斯里兰卡康提城里，\n有座湖畔的佛牙寺。\n相传一千六百多年前，\n一位公主把佛牙藏在发髻里，\n渡海护送到了那里。\n从此，它成了这个国家的象征，\n年年举行盛大的巡游。\n巡游大象驮的是象征宝匣，\n佛牙本身，安放在寺中。\n中国的这一颗，故事更曲折。\n据记载，一千五百多年前，\n南朝僧人法献远赴西域，\n把佛牙从于阗请回中原，\n辗转到了北京。\n辽朝时，它被供奉在\n西山灵光寺的招仙塔里。\n一九零零年，宝塔毁于战火。\n第二年，人们清理废墟，\n在塔基下发现一只石函，\n沉香木匣里，佛牙安然无恙。\n后来，人们新建了佛牙舍利塔，\n一直守护到今天。\n一颗牙，跨越山海，\n见证两国千年的往来。\n转给家人，一起看看。",
+      "narration_3min": "世界上有两颗最有名的佛牙，\n一颗在斯里兰卡，一颗在北京。\n先说斯里兰卡这一颗。\n康提古都湖畔，\n有座白墙金顶的佛牙寺。\n相传公元四世纪，\n印度东部羯陵伽国，\n战火将至，\n国王命女儿赫玛玛拉公主\n和丹塔王子，\n把佛牙护送到斯里兰卡避难。\n公主把佛牙藏在发髻里，\n两人扮作朝圣者，渡海而去。\n到了斯里兰卡，国王迎奉建寺。\n这是编年史里的记载。\n一位中国僧人亲眼见过它。\n约一千六百年前，\n法显西行取经，\n在斯里兰卡停留两年多，\n他在《佛国记》里写道：\n都城有佛齿精舍，\n每年三月迎出佛牙，\n供养长达九十天，\n国王亲自操持。\n法显，算是第一位\n报道佛牙节的外国人。\n此后一千多年，佛牙随都城迁移，\n成为国家象征。\n十六世纪末来到康提，\n一九八八年，康提圣城\n列入世界文化遗产。\n每年七八月间，\n康提举行盛大的佛牙巡游，\n连续十个夜晚，\n大象、鼓手、舞者、火炬手，\n蜿蜒穿过街道。\n不过要说明：\n领头大象驮的，是象征宝匣，\n佛牙本身安放在寺内，\n七重金匣，一层套一层，\n日常并不示人。\n再说北京这一颗，\n故事更加曲折。\n据记载，五世纪中叶，\n南朝僧人法献在于阗\n（今新疆和田）请得佛牙，\n带回建康（今南京），\n后送长安，辗转来到北京。\n辽道宗咸雍七年，\n一零七一年，\n丞相耶律仁先的母亲出资，\n在西山灵光寺建起招仙塔，\n把佛牙供奉在塔中。\n《辽史》里，记下了这件事。\n这一放，就是八百三十年。\n一九零零年，八国联军入侵，\n灵光寺和招仙塔，\n毁于炮火，只剩塔基。\n第二年清理废墟，\n先发现刻着建塔年月的露盘，\n又从塔基下挖出一只石函，\n函里是一只沉香木匣，\n匣上题着字：\n释迦牟尼佛灵牙舍利，\n天会七年记，善慧书。\n天会七年，是一千多年前的\n九六三年。\n打开木匣，佛牙安然无恙。\n史书、刻文、题记，\n三样东西，互相印证。\n上世纪五十年代末，\n人们在老塔基北侧，\n新建佛牙舍利塔，\n八角十三层，高五十一米，\n一九六四年落成。\n佛牙从此供奉在新塔之中，\n老塔基还保留在池畔，\n供人凭吊。\n一颗渡海，一颗越岭；\n一颗在湖畔古都，\n一颗在北京西山。\n两颗佛牙，跨越山海，\n见证了中国与斯里兰卡\n千年的往来。\n人心里珍藏的东西，\n只要有人守护，\n就能被岁月温柔以待。\n把这个故事，转给家人吧。",
+      "shots": [
+        {
+          "shot_id": 1,
+          "timestamp": "0:00–0:09",
+          "start_s": 0.0,
+          "end_s": 9.0,
+          "duration_s": 9.0,
+          "is_60s": true,
+          "narration": "世界上有两颗最有名的佛牙，一颗在斯里兰卡，一颗在北京。",
+          "visual_zh": "分屏意象：康提湖畔佛牙寺暮色与北京西山宝塔晨光，左右对照",
+          "prompt_zh": "康提佛牙寺与北京西山宝塔对照",
+          "prompt_en": "Temple of the Tooth by Kandy lake at dusk and pagoda in Beijing West Hills at dawn, diptych composition cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "lake reflections shimmering, mist drifting over hills",
+          "subtitle_raw": "两颗佛牙／两座城市",
+          "subtitle_lines": [
+            "两颗佛牙",
+            "两座城市"
+          ],
+          "t2v_prompt": "Temple of the Tooth by Kandy lake at dusk and pagoda in Beijing West Hills at dawn, diptych composition, lake reflections shimmering, mist drifting over hills, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 2,
+          "timestamp": "0:09–0:21",
+          "start_s": 9.0,
+          "end_s": 21.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "先说斯里兰卡。康提湖畔有座佛牙寺，白墙金顶，倒映湖水。相传四世纪，羯陵伽国战火将至。",
+          "visual_zh": "康提湖与佛牙寺全景，白墙八角亭与金顶，倒影",
+          "prompt_zh": "康提湖畔佛牙寺全景",
+          "prompt_en": "Temple of the Tooth in Kandy Sri Lanka by the lake, white walls and golden roof reflected in water cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "gentle ripples on lake, clouds moving slowly",
+          "subtitle_raw": "康提湖畔的佛牙寺",
+          "subtitle_lines": [
+            "康提湖畔的佛牙寺"
+          ],
+          "t2v_prompt": "Temple of the Tooth in Kandy Sri Lanka by the lake, white walls and golden roof reflected in water, gentle ripples on lake, clouds moving slowly, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 3,
+          "timestamp": "0:21–0:36",
+          "start_s": 21.0,
+          "end_s": 36.0,
+          "duration_s": 15.0,
+          "is_60s": true,
+          "narration": "国王命赫玛玛拉公主和丹塔王子护送佛牙避难。公主把佛牙藏在发髻里，扮作朝圣者渡海而去。",
+          "visual_zh": "古代帆船渡海远景；公主背影立于船头，发髻特写含蓄（不露正脸）",
+          "prompt_zh": "公主背影与古代帆船渡海",
+          "prompt_en": "ancient sailing ship on the Indian Ocean, princess from behind at the bow with hair bun, distant sails cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "跟随横移",
+          "motion_en": "ship sailing slowly, waves rolling, sails billowing gently",
+          "subtitle_raw": "相传公主藏牙于发髻／渡海护送",
+          "subtitle_lines": [
+            "相传公主藏牙于发髻",
+            "渡海护送"
+          ],
+          "t2v_prompt": "ancient sailing ship on the Indian Ocean, princess from behind at the bow with hair bun, distant sails, ship sailing slowly, waves rolling, sails billowing gently, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 4,
+          "timestamp": "0:36–0:46",
+          "start_s": 36.0,
+          "end_s": 46.0,
+          "duration_s": 10.0,
+          "is_60s": false,
+          "narration": "到了斯里兰卡，国王隆重迎奉，建寺供奉。这是编年史里的记载。",
+          "visual_zh": "古代都城迎奉队伍远景剪影，宫殿与寺塔",
+          "prompt_zh": "古代都城迎奉队伍远景",
+          "prompt_en": "ancient capital welcoming procession in distant silhouette, palace and temple towers cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "procession moving slowly, banners fluttering",
+          "subtitle_raw": "编年史里的记载",
+          "subtitle_lines": [
+            "编年史里的记载"
+          ],
+          "t2v_prompt": "ancient capital welcoming procession in distant silhouette, palace and temple towers, procession moving slowly, banners fluttering, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 5,
+          "timestamp": "0:46–1:00",
+          "start_s": 46.0,
+          "end_s": 60.0,
+          "duration_s": 14.0,
+          "is_60s": false,
+          "narration": "一位中国僧人亲眼见过它。法显在斯里兰卡停留两年多，《佛国记》写道：每年三月迎出佛牙，供养九十天。",
+          "visual_zh": "僧人背影伏案书写（书页无可读文字），窗外异国寺塔",
+          "prompt_zh": "僧人背影书写行记",
+          "prompt_en": "monk from behind writing travel records by lamplight, blank pages no readable text, foreign temple towers outside window cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定微推",
+          "motion_en": "brush moving slowly, lamp flame flickering",
+          "subtitle_raw": "法显亲眼见过／写进了《佛国记》",
+          "subtitle_lines": [
+            "法显亲眼见过",
+            "写进了《佛国记》"
+          ],
+          "t2v_prompt": "monk from behind writing travel records by lamplight, blank pages no readable text, foreign temple towers outside window, brush moving slowly, lamp flame flickering, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 6,
+          "timestamp": "1:00–1:13",
+          "start_s": 60.0,
+          "end_s": 73.0,
+          "duration_s": 13.0,
+          "is_60s": false,
+          "narration": "此后一千多年，佛牙随都城迁移，成为国家象征。十六世纪末来到康提，一九八八年康提圣城列入世界文化遗产。",
+          "visual_zh": "山城康提全景，湖、寺、王宫建筑群，云雾",
+          "prompt_zh": "康提圣城全景",
+          "prompt_en": "sacred city of Kandy panorama, lake temple and royal buildings in mountain mist cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢升起",
+          "motion_en": "mist lifting over the city, light spreading",
+          "subtitle_raw": "康提圣城／世界文化遗产",
+          "subtitle_lines": [
+            "康提圣城",
+            "世界文化遗产"
+          ],
+          "t2v_prompt": "sacred city of Kandy panorama, lake temple and royal buildings in mountain mist, mist lifting over the city, light spreading, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 7,
+          "timestamp": "1:13–1:27",
+          "start_s": 73.0,
+          "end_s": 87.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "每年七八月，康提举行佛牙巡游，连续十夜，大象鼓手舞者火炬手蜿蜒穿过街道。领头大象驮的是象征宝匣，佛牙本身安放在寺内七重金匣中。",
+          "visual_zh": "夜巡游灯火长龙远景，人群剪影，盛装大象驮宝匣（远景）",
+          "prompt_zh": "康提夜巡游灯火长龙",
+          "prompt_en": "night procession in Kandy, river of lights, decorated elephant carrying a casket, crowd silhouettes, wide shot cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "lights swaying, procession advancing slowly",
+          "subtitle_raw": "大象驮的是象征宝匣",
+          "subtitle_lines": [
+            "大象驮的是象征宝匣"
+          ],
+          "t2v_prompt": "night procession in Kandy, river of lights, decorated elephant carrying a casket, crowd silhouettes, wide shot, lights swaying, procession advancing slowly, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 8,
+          "timestamp": "1:27–1:41",
+          "start_s": 87.0,
+          "end_s": 101.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "再说北京这一颗。据记载，五世纪中叶，法献在于阗请得佛牙，带回建康，后送长安，辗转来到燕京。",
+          "visual_zh": "僧人背影牵马行于西域古道，雪山背景；地图式山川过渡（无文字地图）",
+          "prompt_zh": "僧人背影西域古道",
+          "prompt_en": "monk from behind leading a horse on an ancient Silk Road path, snow mountains behind cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "跟随横移",
+          "motion_en": "horse walking slowly, wind moving robes and sand",
+          "subtitle_raw": "据记载法献请牙／辗转来到北京",
+          "subtitle_lines": [
+            "据记载法献请牙",
+            "辗转来到北京"
+          ],
+          "t2v_prompt": "monk from behind leading a horse on an ancient Silk Road path, snow mountains behind, horse walking slowly, wind moving robes and sand, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 9,
+          "timestamp": "1:41–1:54",
+          "start_s": 101.0,
+          "end_s": 114.0,
+          "duration_s": 13.0,
+          "is_60s": true,
+          "narration": "一零七一年，耶律仁先母亲出资，在西山灵光寺建招仙塔供奉佛牙。《辽史》记下了这件事。这一放，就是八百三十年。",
+          "visual_zh": "辽代八角密檐塔意象，西山秋色，工匠背影建塔",
+          "prompt_zh": "辽代密檐塔与西山秋色",
+          "prompt_en": "Liao dynasty octagonal dense-eaved pagoda in autumn West Hills, craftsmen from behind cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢上摇",
+          "motion_en": "autumn leaves drifting, light moving over eaves",
+          "subtitle_raw": "一零七一年建招仙塔／一放八百三十年",
+          "subtitle_lines": [
+            "一零七一年建招仙塔",
+            "一放八百三十年"
+          ],
+          "t2v_prompt": "Liao dynasty octagonal dense-eaved pagoda in autumn West Hills, craftsmen from behind, autumn leaves drifting, light moving over eaves, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 10,
+          "timestamp": "1:54–2:06",
+          "start_s": 114.0,
+          "end_s": 126.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "一九零零年，八国联军入侵，灵光寺和招仙塔毁于炮火，只剩塔基。",
+          "visual_zh": "残塔基与废墟远景，阴云，克制不拍战斗场面",
+          "prompt_zh": "残塔基废墟远景",
+          "prompt_en": "ruined pagoda base among rubble under grey sky, somber distant view, no battle scenes cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢推近",
+          "motion_en": "clouds drifting heavily, dust settling",
+          "subtitle_raw": "一九零零年／宝塔毁于战火",
+          "subtitle_lines": [
+            "一九零零年",
+            "宝塔毁于战火"
+          ],
+          "t2v_prompt": "ruined pagoda base among rubble under grey sky, somber distant view, no battle scenes, clouds drifting heavily, dust settling, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 11,
+          "timestamp": "2:06–2:22",
+          "start_s": 126.0,
+          "end_s": 142.0,
+          "duration_s": 16.0,
+          "is_60s": true,
+          "narration": "第二年清理废墟，发现石刻露盘，又从塔基挖出石函，沉香木匣上题着九六三年的字。打开木匣，佛牙安然无恙。",
+          "visual_zh": "石函与沉香木盒特写，暖光，匣面无可读文字（题字后期字幕说明）",
+          "prompt_zh": "石函与沉香木匣特写",
+          "prompt_en": "stone casket and agarwood box close-up in warm light, blank surface no readable text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "固定微推",
+          "motion_en": "light gliding over wood grain, dust motes floating",
+          "subtitle_raw": "石函重现／佛牙安然无恙",
+          "subtitle_lines": [
+            "石函重现",
+            "佛牙安然无恙"
+          ],
+          "t2v_prompt": "stone casket and agarwood box close-up in warm light, blank surface no readable text, light gliding over wood grain, dust motes floating, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 12,
+          "timestamp": "2:22–2:33",
+          "start_s": 142.0,
+          "end_s": 153.0,
+          "duration_s": 11.0,
+          "is_60s": false,
+          "narration": "史书、刻文、题记，三样东西互相印证。",
+          "visual_zh": "古籍、石刻、木匣三件静物并置（书页碑面均无可读文字）",
+          "prompt_zh": "古籍石刻木匣静物",
+          "prompt_en": "ancient book, carved stone and wooden box arranged as still life, all surfaces blank, no readable text cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "横移",
+          "motion_en": "soft light sweeping across the three objects",
+          "subtitle_raw": "史书刻文题记／互相印证",
+          "subtitle_lines": [
+            "史书刻文题记",
+            "互相印证"
+          ],
+          "t2v_prompt": "ancient book, carved stone and wooden box arranged as still life, all surfaces blank, no readable text, soft light sweeping across the three objects, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 13,
+          "timestamp": "2:33–2:47",
+          "start_s": 153.0,
+          "end_s": 167.0,
+          "duration_s": 14.0,
+          "is_60s": true,
+          "narration": "上世纪五十年代末新建佛牙舍利塔，八角十三层，高五十一米，一九六四年落成。老塔基保留在池畔。",
+          "visual_zh": "灵光寺佛牙舍利塔全景，秋日红叶，金鱼池畔老塔基",
+          "prompt_zh": "北京灵光寺佛牙舍利塔",
+          "prompt_en": "octagonal thirteen-story pagoda at Lingguang Temple Beijing West Hills, autumn red leaves, pond in foreground cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢升起",
+          "motion_en": "leaves falling gently, pond rippling",
+          "subtitle_raw": "一九六四年新塔落成",
+          "subtitle_lines": [
+            "一九六四年新塔落成"
+          ],
+          "t2v_prompt": "octagonal thirteen-story pagoda at Lingguang Temple Beijing West Hills, autumn red leaves, pond in foreground, leaves falling gently, pond rippling, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 14,
+          "timestamp": "2:47–2:59",
+          "start_s": 167.0,
+          "end_s": 179.0,
+          "duration_s": 12.0,
+          "is_60s": true,
+          "narration": "一颗渡海，一颗越岭；一颗在湖畔古都，一颗在北京西山。两颗佛牙见证两国千年往来。",
+          "visual_zh": "海浪与雪山意象交替，回到两座城市对照画面",
+          "prompt_zh": "海浪与雪山对照",
+          "prompt_en": "ocean waves at dawn and snow mountain pass, then two temple cities in warm light cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢横移",
+          "motion_en": "waves rolling, clouds over snow peaks",
+          "subtitle_raw": "一颗渡海／一颗越岭",
+          "subtitle_lines": [
+            "一颗渡海",
+            "一颗越岭"
+          ],
+          "t2v_prompt": "ocean waves at dawn and snow mountain pass, then two temple cities in warm light, waves rolling, clouds over snow peaks, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        },
+        {
+          "shot_id": 15,
+          "timestamp": "2:59–3:10",
+          "start_s": 179.0,
+          "end_s": 190.0,
+          "duration_s": 11.0,
+          "is_60s": true,
+          "narration": "人心里珍藏的东西，只要有人守护，就能被岁月温柔以待。把这个故事，转给家人吧。",
+          "visual_zh": "清晨西山宝塔立于云雾之上，老人背影远望",
+          "prompt_zh": "云雾之上的宝塔与老人背影",
+          "prompt_en": "pagoda above morning mist in Beijing West Hills, elderly person from behind gazing into distance cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "camera_motion": "缓慢拉远",
+          "motion_en": "mist flowing below the pagoda, sun rising",
+          "subtitle_raw": "有人守护／岁月温柔以待",
+          "subtitle_lines": [
+            "有人守护",
+            "岁月温柔以待"
+          ],
+          "t2v_prompt": "pagoda above morning mist in Beijing West Hills, elderly person from behind gazing into distance, mist flowing below the pagoda, sun rising, cinematic, warm soft light, Chinese historical atmosphere, vertical 9:16, no text, no watermark, no Buddha statue close-up, people seen from behind or as distant silhouettes",
+          "negative_prompt": "readable text, letters, calligraphy, watermark, logo, Buddha statue close-up, distorted hands, extra fingers, modern cars, neon signs, low quality, blurry, jittery camera, oversaturated, anime, 3d render"
+        }
+      ],
+      "tts_pronunciation_notes": "康提（kāng tí）、羯陵伽（jié líng jiā）、赫玛玛拉（hè mǎ mǎ lā）、丹塔（dān tǎ）、法显（fǎ xiǎn）、法献（fǎ xiàn，注意与法显区分，旁白中可加“南朝僧人”定语防混淆）、于阗（yú tián）、建康（jiàn kāng）、燕京（yān jīng）、咸雍（xián yōng）、耶律仁先（yē lǜ rén xiān）、招仙塔（zhāo xiān tǎ）、露盘（lù pán）、沉香（chén xiāng）、埃萨拉佩拉哈拉（āi sà lā pèi lā hā lā，如用须慢读）、阿努拉德普勒（ā nǔ lā dé pǔ lè）。年份逐字读。",
+      "music_notes": "低沉弦乐+远钟（合成音色即可，不用寺院实录钟声/诵经），巡游段加轻鼓点，结尾收于钢琴单音。",
+      "titles": [
+        "两颗佛牙，一颗在斯里兰卡，一颗在北京",
+        "公主把佛牙藏在发髻里渡海，法显亲眼见过",
+        "塔毁了，石函里的佛牙却安然无恙"
+      ],
+      "tags": [
+        "#佛牙",
+        "#灵光寺",
+        "#斯里兰卡",
+        "#康提",
+        "#法显",
+        "#历史故事",
+        "#中外交流",
+        "#中老年"
+      ],
+      "comment_hook": "您去过北京西山八大处吗？灵光寺的佛牙塔，您见过没有？",
+      "verification_notes": "- **史实/可核查**：法显《佛国记》记载、《辽史》1071 年安置、露盘刻文、1901 年石函与 963 年题记、1964 年新塔（51 米八角十三层）、康提圣城 1988 年世界遗产、巡游宝匣为象征物。\n- **传统叙述/传说**：四颗佛牙去向、公主发髻藏牙、法献请牙经过——旁白用“相传/据记载/编年史里”。\n- **争议**：佛牙真伪不作裁定；“世界仅存两颗”为佛教传统口径，旁白表述为“最有名的两颗/传统上认为”，不作科学断言。\n- **不要宣称**：“经鉴定确为佛陀牙齿”“瞻礼佛牙有功效/功德”；巡游大象驮的是真佛牙；1900 年当年即发现石函（应为 1901 年清理时）；新塔为原地复原；画面不出现佛牙特写、不出现可读题字（题记内容只用字幕/旁白转述）。\n\n---",
+      "shot_count_3min": 15,
+      "shot_count_60s": 11,
+      "char_count_60s": 259,
+      "char_count_3min": 732
+    }
+  ]
+}

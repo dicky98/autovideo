@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""CLI to render Buddhist cultural stories shot-by-shot using Wan 2.2 T2V-A14B or Mock engine."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import logging
+from pathlib import Path
+import sys
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+SRC_DIR = REPO_ROOT / "src"
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+from autovideo.story_renderer import _build_engine, render_story_pipeline  # noqa: E402
+from autovideo.storyboard import parse_storyboard_markdown  # noqa: E402
+
+
+def _parse_story_ids(single: int | None, multi: str | None) -> list[int]:
+    if multi:
+        ids: list[int] = []
+        for token in multi.split(","):
+            token = token.strip()
+            if not token:
+                continue
+            if "-" in token:
+                lo, hi = token.split("-", 1)
+                ids.extend(range(int(lo), int(hi) + 1))
+            else:
+                ids.append(int(token))
+        return ids
+    return [single if single is not None else 1]
+
+
+def main() -> int:
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    parser = argparse.ArgumentParser(description="Render storyboard stories shot-by-shot (vertical 9:16).")
+    parser.add_argument(
+        "--storyboard",
+        type=Path,
+        default=REPO_ROOT / "storyboards" / "batch2_buddhist_stories.md",
+        help="Path to storyboard Markdown file.",
+    )
+    parser.add_argument("--story", type=int, default=None, help="Single story ID to render (default: 1).")
+    parser.add_argument("--stories", type=str, default=None, help="Comma/range list of story IDs (e.g. '1,5,9').")
+    parser.add_argument("--variant", choices=["60s", "3min"], default="60s", help="Story duration variant.")
+    parser.add_argument("--engine", choices=["auto", "wan22", "mock"], default="auto", help="Generation backend.")
+    parser.add_argument(
+        "--memory-mode",
+        choices=["auto", "model_cpu_offload", "gpu_resident", "dynamic_swap"],
+        default="model_cpu_offload",
+        help="Wan 2.2 memory mode.",
+    )
+    parser.add_argument("--models-dir", type=Path, default=REPO_ROOT / "models", help="Local models directory.")
+    parser.add_argument("--output-dir", type=Path, default=REPO_ROOT / "outputs" / "stories", help="Output directory.")
+    parser.add_argument("--width", type=int, default=720, help="Output video width (multiple of 16).")
+    parser.add_argument("--height", type=int, default=1280, help="Output video height (multiple of 16).")
+    parser.add_argument("--steps", type=int, default=40, help="Inference steps per shot.")
+    parser.add_argument("--fps", type=int, default=16, help="Output video FPS.")
+    parser.add_argument("--seed", type=int, default=202601, help="Base seed.")
+    parser.add_argument("--no-tts", action="store_true", help="Disable edge-tts narration synthesis.")
+    parser.add_argument("--tts-voice", type=str, default="zh-CN-YunxiNeural", help="edge-tts Chinese voice name.")
+    parser.add_argument("--tts-rate", type=str, default="-12%", help="edge-tts speaking rate.")
+    parser.add_argument("--bgm", type=Path, default=None, help="Optional instrumental BGM audio file (mixed at -18dB).")
+    parser.add_argument("--max-shots", type=int, default=None, help="Limit number of shots (for smoke tests).")
+    parser.add_argument("--overwrite", action="store_true", help="Regenerate shots even if cached files exist.")
+    args = parser.parse_args()
+
+    batch = parse_storyboard_markdown(args.storyboard)
+    story_ids = _parse_story_ids(args.story, args.stories)
+
+    engine = _build_engine(
+        engine_mode=args.engine,
+        memory_mode=args.memory_mode,
+        models_dir=args.models_dir,
+        outputs_dir=args.output_dir,
+        fps=args.fps,
+        mock_step_delay_s=0.0,
+    )
+
+    try:
+        manifests = []
+        for sid in story_ids:
+            story = batch.get_story(sid)
+            manifest = render_story_pipeline(
+                story,
+                variant=args.variant,
+                output_dir=args.output_dir,
+                engine=engine,
+                models_dir=args.models_dir,
+                width=args.width,
+                height=args.height,
+                steps=args.steps,
+                fps=args.fps,
+                base_seed=args.seed,
+                enable_tts=not args.no_tts,
+                tts_voice=args.tts_voice,
+                tts_rate=args.tts_rate,
+                bgm_path=args.bgm,
+                max_shots=args.max_shots,
+                overwrite=args.overwrite,
+            )
+            manifests.append(manifest)
+            print(
+                f"DONE Story {sid:02d} ({args.variant}): {manifest['shot_count']} shots, "
+                f"{manifest['total_duration_s']:.2f}s, TTS={manifest['tts_segments_synthesized']}/{manifest['shot_count']} "
+                f"-> {manifest['final_video_path']}"
+            )
+    finally:
+        engine.unload()
+
+    summary_path = args.output_dir / "last_render_summary.json"
+    summary_path.parent.mkdir(parents=True, exist_ok=True)
+    summary_path.write_text(json.dumps(manifests, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
