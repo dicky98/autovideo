@@ -491,4 +491,51 @@ def test_prepare_story_assets_helpers_and_assembly(tmp_path: Path, monkeypatch: 
     assert manifest["total_duration_s"] >= 2.5
 
 
+def test_wan22_ti2v5b_l4_memory_mode_and_mock_pipeline(tmp_path: Path) -> None:
+    from autovideo.engine import Wan22Engine, _is_dual_moe_model_dir
+    from autovideo.story_renderer import render_story_pipeline
+    from autovideo.storyboard import parse_storyboard_markdown
+
+    # Dense 5B model dir (transformer_2: [null, null]) vs dual MoE A14B
+    dense_dir = tmp_path / "Wan2.2-TI2V-5B-Diffusers"
+    dense_dir.mkdir()
+    (dense_dir / "model_index.json").write_text(json.dumps({"transformer_2": [None, None]}), encoding="utf-8")
+    assert _is_dual_moe_model_dir(dense_dir) is False
+
+    moe_dir = tmp_path / "Wan2.2-T2V-A14B-Diffusers"
+    moe_dir.mkdir()
+    (moe_dir / "model_index.json").write_text(json.dumps({"transformer_2": ["diffusers", "WanTransformer3DModel"]}), encoding="utf-8")
+    assert _is_dual_moe_model_dir(moe_dir) is True
+
+    # L4 24GB (22.5 GB usable) stays fast on model_cpu_offload for dense 5B; T4 15GB uses group_offload
+    assert Wan22Engine._resolve_memory_mode("auto", total_vram_gb=22.5, avail_ram_gb=53.0, is_dual_moe=False) == "model_cpu_offload"
+    assert Wan22Engine._resolve_memory_mode("auto", total_vram_gb=15.0, avail_ram_gb=53.0, is_dual_moe=False) == "group_offload"
+
+    repo_md = Path(__file__).resolve().parents[1] / "storyboards" / "batch2_buddhist_stories.md"
+    story1 = parse_storyboard_markdown(repo_md).get_story(1)
+    manifest = render_story_pipeline(
+        story1,
+        variant="60s",
+        output_dir=tmp_path / "l4_renders",
+        engine_mode="mock",
+        t2v_model_subdir="Wan2.2-TI2V-5B-Diffusers",
+        width=224,
+        height=384,
+        steps=2,
+        fps=24,
+        max_frames=49,
+        guidance_scale=5.0,
+        guidance_scale_2=None,
+        flow_shift=5.0,
+        enable_tts=False,
+        max_shots=1,
+    )
+    assert manifest["model_id"] == "Wan-AI/Wan2.2-TI2V-5B-Diffusers (mock)"
+    assert manifest["fps"] == 24
+    assert manifest["guidance_scale"] == 5.0
+    assert manifest["guidance_scale_2"] is None
+    assert Path(manifest["final_video_path"]).is_file()
+
+
+
 

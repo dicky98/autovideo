@@ -69,12 +69,13 @@ autovideo/
 
 项目内置 **Wan 2.2 T2V-A14B** 竖屏（9:16，`720×1280`）逐镜生成管线，专为中老年受众优化：慢速中文 TTS（`edge-tts`，`rate=-12%`，含 0.35s 句间气口）、黑描边大号白字 ASS/SRT 字幕（单行 `<=14` 字，底部 12% 安全边距）、严格合规负面提示词（无可读文字、无佛像特写、人物背影/剪影），以及按镜头断线续渲。
 
-### 方式一：Google Colab H100 一键生成（推荐）
+### 方式一：Google Colab 一键生成（推荐）
 
 直接在浏览器打开已上传至 Google Drive 的生产 Notebook：
-- **`colab_h100_wan22_t2v.ipynb`**：`https://colab.research.google.com/drive/1uu_pRbEyTJx1sQ_NiPf4YAvL2u_aBCXh`
+- **Colab L4 (24GB) 推荐 — `colab_l4_wan22_ti2v5b.ipynb`**：`https://colab.research.google.com/drive/1RlgG1nugVlXCUaMcTUXK8GDafkH-K5_v`（使用阿里通义官方 `Wan2.2-TI2V-5B-Diffusers`，原生 **704×1280 @ 24fps**，自动复用 Drive 10.60 GiB 共享权重与已生成 TTS，不排队、约 20–25 分钟出 11 镜成片）
+- **Colab H100 / A100-40GB — `colab_h100_wan22_t2v.ipynb`**：`https://colab.research.google.com/drive/1uu_pRbEyTJx1sQ_NiPf4YAvL2u_aBCXh`（使用双专家 MoE `Wan2.2-T2V-A14B-Diffusers`）
 
-**存储建议**：Colab H100 会自动复用 Drive 中已同步的 T2V 分片，并用 `aria2c -x 16` 从 Hugging Face 极速补齐缺失分片至本地 NVMe `/content/models/Wan2.2-T2V-A14B-Diffusers`（加载比直接读取 Drive FUSE 快 10–20 倍）；而所有生成的镜头、配音、字幕与成片则直接写入 `/content/drive/MyDrive/autovideo/renders/`，断线不丢进度。
+**存储建议**：Colab 会自动复用 Drive 中已同步的分片，并用 `aria2c -x 16` 从 Hugging Face 极速补齐缺失分片至本地 NVMe `/content/models/...`（加载比直接读取 Drive FUSE 快 10–20 倍）；而所有生成的镜头、配音、字幕与成片则直接写入 `/content/drive/MyDrive/autovideo/renders/`，断线不丢进度。
 
 ### 方式二：命令行逐镜渲染与本地 CPU 预览
 
@@ -88,10 +89,17 @@ autovideo/
   --width 368 --height 640 --steps 4 --fps 16 \
   --output-dir outputs/story_mock_test
 
-# 3) H100 GPU 正式生成（720x1280 竖屏，自动断点续渲）
+# 3) L4 24GB 正式生成（Wan 2.2 TI2V-5B，704x1280 @ 24fps）
 .venv/bin/python scripts/render_story.py \
+  --model-variant ti2v-5b \
   --story 1 --variant 60s --engine wan22 \
-  --width 720 --height 1280 --steps 40 --fps 16 \
+  --models-dir /content/models \
+  --output-dir outputs/stories
+
+# 4) H100 / A100-40GB 正式生成（Wan 2.2 T2V-A14B，720x1280 @ 16fps）
+.venv/bin/python scripts/render_story.py \
+  --model-variant t2v-a14b \
+  --story 1 --variant 60s --engine wan22 \
   --models-dir /content/models \
   --output-dir outputs/stories
 ```

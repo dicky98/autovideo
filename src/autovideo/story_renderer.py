@@ -366,12 +366,14 @@ def _build_engine(
     models_dir: Path,
     outputs_dir: Path,
     fps: int,
+    t2v_model_subdir: str = "Wan2.2-T2V-A14B-Diffusers",
     mock_step_delay_s: float = 0.0,
 ) -> BaseVideoEngine:
     settings = Settings(
         engine_mode=engine_mode,
         memory_mode=memory_mode,
         models_dir=models_dir,
+        t2v_model_subdir=t2v_model_subdir,
         outputs_dir=outputs_dir,
         default_fps=fps,
         mock_step_delay_s=mock_step_delay_s,
@@ -597,11 +599,15 @@ def render_story_pipeline(
     engine_mode: EngineMode = "auto",
     memory_mode: MemoryMode = "model_cpu_offload",
     models_dir: Path = Path("models"),
+    t2v_model_subdir: str = "Wan2.2-T2V-A14B-Diffusers",
     width: int = 720,
     height: int = 1280,
     steps: int = 40,
     fps: int = 16,
     max_frames: int = 81,
+    guidance_scale: float = 4.0,
+    guidance_scale_2: float | None = 3.0,
+    flow_shift: float | None = None,
     base_seed: int = 202601,
     enable_tts: bool = True,
     tts_voice: str = "zh-CN-YunxiNeural",
@@ -645,10 +651,11 @@ def render_story_pipeline(
             models_dir=models_dir,
             outputs_dir=output_dir,
             fps=fps,
+            t2v_model_subdir=t2v_model_subdir,
             mock_step_delay_s=0.0,
         )
 
-    flow_shift = resolve_flow_shift(width, height, None)
+    resolved_flow_shift = resolve_flow_shift(width, height, flow_shift)
     cancel_event = threading.Event()
     records: list[RenderedShotRecord] = []
     fitted_clips: list[Path] = []
@@ -703,7 +710,7 @@ def render_story_pipeline(
                 logger.info("[Story %02d Shot %02d] RESUME existing %s", story.story_id, shot.shot_id, shot_mp4.name)
             else:
                 logger.info(
-                    "[Story %02d Shot %02d] Generating %dx%d %df @ %d steps (seed=%d, backend=%s)...",
+                    "[Story %02d Shot %02d] Generating %dx%d %df @ %d steps (seed=%d, backend=%s, model=%s)...",
                     story.story_id,
                     shot.shot_id,
                     width,
@@ -712,6 +719,7 @@ def render_story_pipeline(
                     steps,
                     seed,
                     engine.backend_name,
+                    engine.model_id_for_mode("t2v"),
                 )
                 req = GenerationInput(
                     job_id=f"s{story.story_id:02d}_{variant}_shot{shot.shot_id:02d}",
@@ -722,9 +730,9 @@ def render_story_pipeline(
                     height=height,
                     num_frames=wan_frames,
                     num_inference_steps=steps,
-                    guidance_scale=4.0,
-                    guidance_scale_2=3.0,
-                    flow_shift=flow_shift,
+                    guidance_scale=guidance_scale,
+                    guidance_scale_2=guidance_scale_2,
+                    flow_shift=resolved_flow_shift,
                     fps=fps,
                     seed=seed,
                     output_video_path=shot_mp4,
@@ -745,6 +753,7 @@ def render_story_pipeline(
                             "variant": variant,
                             "shot_id": shot.shot_id,
                             "engine": engine.backend_name,
+                            "model_id": engine.model_id_for_mode("t2v"),
                             "prompt": shot.t2v_prompt,
                             "negative_prompt": shot.negative_prompt,
                             "width": width,
@@ -752,6 +761,9 @@ def render_story_pipeline(
                             "num_frames": wan_frames,
                             "fps": fps,
                             "steps": steps,
+                            "guidance_scale": guidance_scale,
+                            "guidance_scale_2": guidance_scale_2,
+                            "flow_shift": resolved_flow_shift,
                             "seed": seed,
                             "inference_seconds": infer_s,
                             "peak_vram_gb": peak_vram,
@@ -825,11 +837,14 @@ def render_story_pipeline(
             "title": story.title,
             "variant": variant,
             "engine_backend": engine.backend_name,
+            "model_id": engine.model_id_for_mode("t2v"),
             "width": width,
             "height": height,
             "fps": fps,
             "steps": steps,
-            "flow_shift": flow_shift,
+            "guidance_scale": guidance_scale,
+            "guidance_scale_2": guidance_scale_2,
+            "flow_shift": resolved_flow_shift,
             "shot_count": len(records),
             "tts_enabled": enable_tts,
             "tts_voice": tts_voice,

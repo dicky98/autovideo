@@ -7,6 +7,7 @@ from collections.abc import Callable
 from dataclasses import dataclass
 import gc
 import inspect
+import json
 import logging
 import math
 from pathlib import Path
@@ -216,8 +217,21 @@ def _apply_component_group_offload(
     )
 
 
+def _is_dual_moe_model_dir(model_dir: Path) -> bool:
+    """Return True if model_index.json declares a dual-transformer MoE pipeline (A14B), False for dense 5B."""
+    index_path = model_dir / "model_index.json"
+    if not index_path.is_file():
+        return True
+    try:
+        data = json.loads(index_path.read_text(encoding="utf-8"))
+        t2 = data.get("transformer_2")
+        return t2 not in (None, [None, None])
+    except Exception:
+        return True
+
+
 class Wan22Engine(BaseVideoEngine):
-    """Production Alibaba Wan 2.2 A14B MoE engine powered by Diffusers on NVIDIA H100/A100."""
+    """Production Alibaba Wan 2.2 A14B MoE / TI2V-5B engine powered by Diffusers on H100/A100/L4."""
 
     backend_name = "wan22"
 
@@ -240,10 +254,25 @@ class Wan22Engine(BaseVideoEngine):
         requested: str,
         total_vram_gb: float | None = None,
         avail_ram_gb: float | None = None,
+        is_dual_moe: bool = True,
     ) -> str:
         if requested == "group_offload":
             return "group_offload"
-        if total_vram_gb is not None and total_vram_gb < 52.0 and requested in (
+        if is_dual_moe:
+            if total_vram_gb is not None and total_vram_gb < 52.0 and requested in (
+                "auto",
+                "model_cpu_offload",
+                "dynamic_swap",
+            ):
+                return "group_offload"
+            if requested != "auto":
+                return requested
+            avail = avail_ram_gb if avail_ram_gb is not None else (psutil.virtual_memory().available / (1024**3))
+            # Both A14B MoE pipelines total ~106.5 GB of DiT weights + 10.6 GB shared UMT5 text encoder.
+            # Keep both in host RAM with model_cpu_offload when >= 140 GB host RAM is available.
+            return "model_cpu_offload" if avail >= 140.0 else "dynamic_swap"
+        # Dense 5B model (e.g. Wan2.2-TI2V-5B-Diffusers): ~9.3 GiB BF16 transformer + 10.6 GiB text_encoder + 2.6 GiB VAE
+        if total_vram_gb is not None and total_vram_gb < 18.0 and requested in (
             "auto",
             "model_cpu_offload",
             "dynamic_swap",
@@ -251,10 +280,7 @@ class Wan22Engine(BaseVideoEngine):
             return "group_offload"
         if requested != "auto":
             return requested
-        avail = avail_ram_gb if avail_ram_gb is not None else (psutil.virtual_memory().available / (1024**3))
-        # Both A14B MoE pipelines total ~106.5 GB of DiT weights + 10.6 GB shared UMT5 text encoder.
-        # Keep both in host RAM with model_cpu_offload when >= 140 GB host RAM is available.
-        return "model_cpu_offload" if avail >= 140.0 else "dynamic_swap"
+        return "model_cpu_offload"
 
     def model_id_for_mode(self, mode: JobMode) -> str:
         return (
@@ -282,27 +308,34 @@ class Wan22Engine(BaseVideoEngine):
                 "Set AUTOVIDEO_ENGINE_MODE=mock for CPU preview."
             )
 
-        total_vram_gb = torch.cuda.get_device_properties(torch.cuda.current_device()).total_memory / (1024**3)
-        resolved_mode = self._resolve_memory_mode(self.settings.memory_mode, total_vram_gb=total_vram_gb)
-        if resolved_mode != self.memory_mode:
-            logger.warning(
-                "Detected %.1f GB VRAM (< 52 GB, e.g. A100-40GB); auto-switching memory_mode from '%s' to '%s' "
-                "to prevent CUDA OOM.",
-                total_vram_gb,
-                self.memory_mode,
-                resolved_mode,
-            )
-            self.memory_mode = resolved_mode
-
         t2v_dir = self.settings.t2v_model_path
         i2v_dir = self.settings.i2v_model_path
         has_t2v = (t2v_dir / "model_index.json").is_file()
         has_i2v = (i2v_dir / "model_index.json").is_file()
         if not has_t2v and not has_i2v:
             raise RuntimeError(
-                f"No Wan 2.2 A14B Diffusers models found in {self.settings.models_dir}. "
+                f"No Wan 2.2 Diffusers models found in {self.settings.models_dir}. "
                 "Run `python scripts/pull_models_from_gdrive.py` first."
             )
+
+        primary_dir = t2v_dir if has_t2v else i2v_dir
+        is_dual_moe = _is_dual_moe_model_dir(primary_dir)
+        total_vram_gb = torch.cuda.get_device_properties(torch.cuda.current_device()).total_memory / (1024**3)
+        resolved_mode = self._resolve_memory_mode(
+            self.settings.memory_mode,
+            total_vram_gb=total_vram_gb,
+            is_dual_moe=is_dual_moe,
+        )
+        if resolved_mode != self.memory_mode:
+            logger.warning(
+                "Detected %.1f GB VRAM (is_dual_moe=%s); auto-switching memory_mode from '%s' to '%s' "
+                "to fit VRAM cleanly.",
+                total_vram_gb,
+                is_dual_moe,
+                self.memory_mode,
+                resolved_mode,
+            )
+            self.memory_mode = resolved_mode
 
         self._torch = torch
         if self.settings.enable_tf32:
@@ -547,11 +580,21 @@ class Wan22Engine(BaseVideoEngine):
         torch.cuda.reset_peak_memory_stats()
         t0 = time.monotonic()
 
+        spatial_mod = int(getattr(pipe, "vae_scale_factor_spatial", 8)) * int(pipe.transformer.config.patch_size[1])
+        gen_width = req.width
+        gen_height = req.height
+        if gen_width % spatial_mod != 0:
+            gen_width = max(spatial_mod, (gen_width // spatial_mod) * spatial_mod)
+            logger.warning("Snapping width %d -> %d (multiple of %d)", req.width, gen_width, spatial_mod)
+        if gen_height % spatial_mod != 0:
+            gen_height = max(spatial_mod, (gen_height // spatial_mod) * spatial_mod)
+            logger.warning("Snapping height %d -> %d (multiple of %d)", req.height, gen_height, spatial_mod)
+
         kwargs: dict[str, Any] = {
             "prompt": req.prompt,
             "negative_prompt": req.negative_prompt or "",
-            "height": req.height,
-            "width": req.width,
+            "height": gen_height,
+            "width": gen_width,
             "num_frames": req.num_frames,
             "num_inference_steps": req.num_inference_steps,
             "guidance_scale": req.guidance_scale,
@@ -559,7 +602,8 @@ class Wan22Engine(BaseVideoEngine):
             "callback_on_step_end": on_step_end,
             "callback_on_step_end_tensor_inputs": ["latents"],
         }
-        if req.guidance_scale_2 is not None:
+        # Diffusers raises ValueError if guidance_scale_2 is supplied when boundary_ratio is None (e.g. TI2V-5B)
+        if boundary_ratio is not None and req.guidance_scale_2 is not None:
             kwargs["guidance_scale_2"] = req.guidance_scale_2
 
         if req.mode == "i2v":
