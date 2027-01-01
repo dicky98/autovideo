@@ -8,6 +8,7 @@ import json
 import logging
 import os
 from pathlib import Path
+import re
 import sys
 
 os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
@@ -37,7 +38,25 @@ def _parse_story_ids(single: int | None, multi: str | None) -> list[int]:
     return [single if single is not None else 1]
 
 
-def main() -> int:
+_SIGNED_RATE_RE = re.compile(r"[+-]?\d+(?:\.\d+)?%?")
+
+
+def _normalize_cli_argv(argv: list[str] | None = None) -> list[str]:
+    raw = list(sys.argv[1:] if argv is None else argv)
+    normalized: list[str] = []
+    i = 0
+    while i < len(raw):
+        tok = raw[i]
+        if tok == "--tts-rate" and i + 1 < len(raw) and _SIGNED_RATE_RE.fullmatch(raw[i + 1]):
+            normalized.append(f"{tok}={raw[i + 1]}")
+            i += 2
+            continue
+        normalized.append(tok)
+        i += 1
+    return normalized
+
+
+def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     parser = argparse.ArgumentParser(description="Render storyboard stories shot-by-shot (vertical 9:16).")
     parser.add_argument(
@@ -79,7 +98,7 @@ def main() -> int:
     parser.add_argument("--bgm", type=Path, default=None, help="Optional instrumental BGM audio file (mixed at -18dB).")
     parser.add_argument("--max-shots", type=int, default=None, help="Limit number of shots (for smoke tests).")
     parser.add_argument("--overwrite", action="store_true", help="Regenerate shots even if cached files exist.")
-    args = parser.parse_args()
+    args = parser.parse_args(_normalize_cli_argv(argv))
 
     if args.model_variant == "ti2v-5b":
         t2v_model_subdir = "Wan2.2-TI2V-5B-Diffusers"

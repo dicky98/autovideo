@@ -426,7 +426,25 @@ def upload_story_assets_to_drive(
     }
 
 
-def main() -> int:
+_SIGNED_RATE_RE = re.compile(r"[+-]?\d+(?:\.\d+)?%?")
+
+
+def _normalize_cli_argv(argv: list[str] | None = None) -> list[str]:
+    raw = list(sys.argv[1:] if argv is None else argv)
+    normalized: list[str] = []
+    i = 0
+    while i < len(raw):
+        tok = raw[i]
+        if tok == "--tts-rate" and i + 1 < len(raw) and _SIGNED_RATE_RE.fullmatch(raw[i + 1]):
+            normalized.append(f"{tok}={raw[i + 1]}")
+            i += 2
+            continue
+        normalized.append(tok)
+        i += 1
+    return normalized
+
+
+def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     parser = argparse.ArgumentParser(description="Pre-generate Chinese TTS & ASS/SRT subtitles and upload to Drive.")
     parser.add_argument(
@@ -445,7 +463,7 @@ def main() -> int:
     parser.add_argument("--upload-drive", action="store_true")
     parser.add_argument("--drive-root-id", type=str, default="1PCcu-gwGM6KR9Tf2jS26MwfDXro26TEL")
     parser.add_argument("--overwrite", action="store_true")
-    args = parser.parse_args()
+    args = parser.parse_args(_normalize_cli_argv(argv))
 
     batch = parse_storyboard_markdown(args.storyboard)
     available = [s.story_id for s in batch.stories]

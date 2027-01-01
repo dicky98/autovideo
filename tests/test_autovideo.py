@@ -537,5 +537,72 @@ def test_wan22_ti2v5b_l4_memory_mode_and_mock_pipeline(tmp_path: Path) -> None:
     assert Path(manifest["final_video_path"]).is_file()
 
 
+def test_cli_negative_percent_tts_rate_and_colab_notebooks(tmp_path: Path) -> None:
+    import subprocess
+    import sys
 
+    repo_root = Path(__file__).resolve().parents[1]
+    for script_name in ("render_story.py", "prepare_story_assets.py"):
+        spec = importlib.util.spec_from_file_location(
+            script_name.removesuffix(".py"),
+            repo_root / "scripts" / script_name,
+        )
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        assert mod._normalize_cli_argv(["--tts-rate", "-12%"]) == ["--tts-rate=-12%"]
+        assert mod._normalize_cli_argv(["--tts-rate", "+5%", "--variant", "60s"]) == [
+            "--tts-rate=+5%",
+            "--variant",
+            "60s",
+        ]
+        assert mod._normalize_cli_argv(["--tts-rate", "--help"]) == ["--tts-rate", "--help"]
 
+    out_dir = tmp_path / "cli_rate_test"
+    proc = subprocess.run(
+        [
+            sys.executable,
+            str(repo_root / "scripts" / "render_story.py"),
+            "--model-variant",
+            "ti2v-5b",
+            "--story",
+            "1",
+            "--variant",
+            "60s",
+            "--engine",
+            "mock",
+            "--no-tts",
+            "--tts-rate",
+            "-12%",
+            "--max-shots",
+            "1",
+            "--width",
+            "224",
+            "--height",
+            "384",
+            "--steps",
+            "2",
+            "--output-dir",
+            str(out_dir),
+        ],
+        cwd=str(repo_root),
+        capture_output=True,
+        text=True,
+    )
+    assert proc.returncode == 0, f"STDOUT:\n{proc.stdout}\nSTDERR:\n{proc.stderr}"
+    assert (out_dir / "story_01_60s" / "story_01_60s_final.mp4").is_file()
+
+    for nb_name in ("colab_l4_wan22_ti2v5b.ipynb", "colab_h100_wan22_t2v.ipynb"):
+        nb_path = repo_root / "notebooks" / nb_name
+        nb_data = json.loads(nb_path.read_text(encoding="utf-8"))
+        all_source = "".join(
+            "".join(cell.get("source", []))
+            for cell in nb_data.get("cells", [])
+            if cell.get("cell_type") == "code"
+        )
+        assert "f'--tts-rate={TTS_RATE}'" in all_source, f"Missing safe --tts-rate= form in {nb_name}"
+        assert "'--tts-rate', TTS_RATE" not in all_source, f"Unsafe --tts-rate form still present in {nb_name}"
+        for cell in nb_data.get("cells", []):
+            if cell.get("cell_type") == "code":
+                assert cell.get("outputs") == []
+                assert cell.get("execution_count") is None

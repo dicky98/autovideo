@@ -17,7 +17,7 @@
   - `src/autovideo/story_renderer.py` & `scripts/render_story.py`：9:16 竖屏逐镜生成、`edge-tts` 配音、时长适配、断线续渲与 `Noto Sans CJK SC` 大号黑边白字 ASS/SRT 字幕烧录
   - `scripts/prepare_story_assets.py`：批量中文配音、完整试听 MP3、ASS/SRT 字幕预生成及 Google Drive 幂等上传脚本
   - `scripts/sync_hf_to_gdrive.py` & `scripts/pull_models_from_gdrive.py`：HF ↔ Google Drive 去重同步与 H100/GPU 本地拉取脚本
-  - `tests/test_autovideo.py`：**10/10 用例通过**
+  - `tests/test_autovideo.py`：**11/11 用例通过**（含 `--tts-rate -12%` 参数解析回归测试）
 
 ---
 
