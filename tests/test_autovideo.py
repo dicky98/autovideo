@@ -425,3 +425,70 @@ def test_wan22_memory_mode_a100_40gb_auto_switch() -> None:
     assert Wan22Engine._resolve_memory_mode("model_cpu_offload", total_vram_gb=80.0, avail_ram_gb=83.0) == "model_cpu_offload"
 
 
+def test_prepare_story_assets_helpers_and_assembly(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import subprocess
+    from autovideo.storyboard import parse_storyboard_markdown
+
+    spec = importlib.util.spec_from_file_location(
+        "prepare_story_assets",
+        Path(__file__).resolve().parents[1] / "scripts" / "prepare_story_assets.py",
+    )
+    assert spec and spec.loader
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+
+    assert mod.parse_story_selection("all", [1, 2, 3, 4]) == [1, 2, 3, 4]
+    assert mod.parse_story_selection("1-3,2,4", [1, 2, 3, 4]) == [1, 2, 3, 4]
+    assert mod.extract_drive_id("Created folder: renders (ID: 1abcXYZ_99-0)") == "1abcXYZ_99-0"
+    assert mod.extract_drive_id('{"id": "1jsonId_42"}') == "1jsonId_42"
+
+    # Generate a tiny silent MP3 once and reuse it as mocked TTS output
+    tone_mp3 = tmp_path / "tone.mp3"
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-f",
+            "lavfi",
+            "-i",
+            "anullsrc=r=48000:cl=stereo",
+            "-t",
+            "1.0",
+            "-c:a",
+            "libmp3lame",
+            "-q:a",
+            "4",
+            str(tone_mp3),
+        ],
+        check=True,
+        capture_output=True,
+    )
+
+    def _fake_tts(_text: str, out_mp3: Path, voice: str = "", rate: str = "") -> float:
+        out_mp3.parent.mkdir(parents=True, exist_ok=True)
+        out_mp3.write_bytes(tone_mp3.read_bytes())
+        return 1.0
+
+    monkeypatch.setattr(mod, "synthesize_tts_segment", _fake_tts)
+
+    repo_md = Path(__file__).resolve().parents[1] / "storyboards" / "batch2_buddhist_stories.md"
+    story1 = parse_storyboard_markdown(repo_md).get_story(1)
+    story1.shots = story1.shots_60s[:2]
+
+    out_dir = tmp_path / "pregen"
+    manifest = mod.prepare_story_variant_assets(
+        story1,
+        variant="60s",
+        output_dir=out_dir,
+        pause_s=0.35,
+    )
+    assert manifest["shot_count"] == 2
+    assert manifest["tts_segments_synthesized"] == 2
+    assert Path(manifest["narration_mp3_path"]).is_file()
+    assert Path(manifest["ass_subtitles_path"]).is_file()
+    assert Path(manifest["srt_subtitles_path"]).is_file()
+    assert (out_dir / "story_01_60s" / "assets_manifest.json").is_file()
+    assert manifest["total_duration_s"] >= 2.5
+
+
+
