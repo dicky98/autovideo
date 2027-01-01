@@ -6,8 +6,11 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import os
 from pathlib import Path
 import sys
+
+os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SRC_DIR = REPO_ROOT / "src"
@@ -49,9 +52,9 @@ def main() -> int:
     parser.add_argument("--engine", choices=["auto", "wan22", "mock"], default="auto", help="Generation backend.")
     parser.add_argument(
         "--memory-mode",
-        choices=["auto", "model_cpu_offload", "gpu_resident", "dynamic_swap"],
+        choices=["auto", "model_cpu_offload", "gpu_resident", "dynamic_swap", "group_offload"],
         default="model_cpu_offload",
-        help="Wan 2.2 memory mode.",
+        help="Wan 2.2 memory mode (auto-upgrades to group_offload when VRAM < 52 GB).",
     )
     parser.add_argument("--models-dir", type=Path, default=REPO_ROOT / "models", help="Local models directory.")
     parser.add_argument("--output-dir", type=Path, default=REPO_ROOT / "outputs" / "stories", help="Output directory.")
@@ -59,6 +62,7 @@ def main() -> int:
     parser.add_argument("--height", type=int, default=1280, help="Output video height (multiple of 16).")
     parser.add_argument("--steps", type=int, default=40, help="Inference steps per shot.")
     parser.add_argument("--fps", type=int, default=16, help="Output video FPS.")
+    parser.add_argument("--max-frames", type=int, default=81, help="Maximum Wan 2.2 frames per shot (default: 81).")
     parser.add_argument("--seed", type=int, default=202601, help="Base seed.")
     parser.add_argument("--no-tts", action="store_true", help="Disable edge-tts narration synthesis.")
     parser.add_argument("--tts-voice", type=str, default="zh-CN-YunxiNeural", help="edge-tts Chinese voice name.")
@@ -94,6 +98,7 @@ def main() -> int:
                 height=args.height,
                 steps=args.steps,
                 fps=args.fps,
+                max_frames=args.max_frames,
                 base_seed=args.seed,
                 enable_tts=not args.no_tts,
                 tts_voice=args.tts_voice,

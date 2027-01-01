@@ -6,6 +6,7 @@ from abc import ABC, abstractmethod
 from collections.abc import Callable
 from dataclasses import dataclass
 import gc
+import inspect
 import logging
 import math
 from pathlib import Path
@@ -185,8 +186,38 @@ class BaseVideoEngine(ABC):
         """Optional cleanup hook."""
 
 
+def _apply_component_group_offload(
+    module: Any,
+    *,
+    onload_device: Any,
+    offload_device: Any,
+    offload_type: str,
+    num_blocks_per_group: int,
+    use_stream: bool,
+) -> None:
+    """Apply Diffusers block-level group offloading with signature-checked optional flags."""
+    from diffusers.hooks.group_offloading import apply_group_offloading  # type: ignore[import-not-found]
+
+    sig_params = inspect.signature(apply_group_offloading).parameters
+    extra: dict[str, Any] = {}
+    if "low_cpu_mem_usage" in sig_params:
+        extra["low_cpu_mem_usage"] = True
+    if use_stream and "record_stream" in sig_params:
+        extra["record_stream"] = True
+
+    apply_group_offloading(
+        module,
+        onload_device=onload_device,
+        offload_device=offload_device,
+        offload_type=offload_type,
+        num_blocks_per_group=num_blocks_per_group,
+        use_stream=use_stream,
+        **extra,
+    )
+
+
 class Wan22Engine(BaseVideoEngine):
-    """Production Alibaba Wan 2.2 A14B MoE engine powered by Diffusers on NVIDIA H100."""
+    """Production Alibaba Wan 2.2 A14B MoE engine powered by Diffusers on NVIDIA H100/A100."""
 
     backend_name = "wan22"
 
@@ -202,15 +233,28 @@ class Wan22Engine(BaseVideoEngine):
         self._base_t2v_scheduler_config: dict[str, Any] | None = None
         self._base_i2v_scheduler_config: dict[str, Any] | None = None
         self._active_gpu_mode: JobMode | None = None
+        self._text_encoder_group_offloaded: bool = False
 
     @staticmethod
-    def _resolve_memory_mode(requested: str) -> str:
+    def _resolve_memory_mode(
+        requested: str,
+        total_vram_gb: float | None = None,
+        avail_ram_gb: float | None = None,
+    ) -> str:
+        if requested == "group_offload":
+            return "group_offload"
+        if total_vram_gb is not None and total_vram_gb < 52.0 and requested in (
+            "auto",
+            "model_cpu_offload",
+            "dynamic_swap",
+        ):
+            return "group_offload"
         if requested != "auto":
             return requested
-        avail_gb = psutil.virtual_memory().available / (1024**3)
+        avail = avail_ram_gb if avail_ram_gb is not None else (psutil.virtual_memory().available / (1024**3))
         # Both A14B MoE pipelines total ~106.5 GB of DiT weights + 10.6 GB shared UMT5 text encoder.
         # Keep both in host RAM with model_cpu_offload when >= 140 GB host RAM is available.
-        return "model_cpu_offload" if avail_gb >= 140.0 else "dynamic_swap"
+        return "model_cpu_offload" if avail >= 140.0 else "dynamic_swap"
 
     def model_id_for_mode(self, mode: JobMode) -> str:
         return (
@@ -238,6 +282,18 @@ class Wan22Engine(BaseVideoEngine):
                 "Set AUTOVIDEO_ENGINE_MODE=mock for CPU preview."
             )
 
+        total_vram_gb = torch.cuda.get_device_properties(torch.cuda.current_device()).total_memory / (1024**3)
+        resolved_mode = self._resolve_memory_mode(self.settings.memory_mode, total_vram_gb=total_vram_gb)
+        if resolved_mode != self.memory_mode:
+            logger.warning(
+                "Detected %.1f GB VRAM (< 52 GB, e.g. A100-40GB); auto-switching memory_mode from '%s' to '%s' "
+                "to prevent CUDA OOM.",
+                total_vram_gb,
+                self.memory_mode,
+                resolved_mode,
+            )
+            self.memory_mode = resolved_mode
+
         t2v_dir = self.settings.t2v_model_path
         i2v_dir = self.settings.i2v_model_path
         has_t2v = (t2v_dir / "model_index.json").is_file()
@@ -260,16 +316,19 @@ class Wan22Engine(BaseVideoEngine):
             str(shared_root),
             subfolder="text_encoder",
             torch_dtype=torch.bfloat16,
+            low_cpu_mem_usage=True,
         )
         self._vae = AutoencoderKLWan.from_pretrained(
             str(shared_root),
             subfolder="vae",
             torch_dtype=torch.float32,
+            low_cpu_mem_usage=True,
         )
         if hasattr(self._vae, "enable_tiling"):
             self._vae.enable_tiling()
         if hasattr(self._vae, "enable_slicing"):
             self._vae.enable_slicing()
+        gc.collect()
 
         if self.memory_mode == "model_cpu_offload":
             if has_t2v:
@@ -281,6 +340,9 @@ class Wan22Engine(BaseVideoEngine):
         elif self.memory_mode == "gpu_resident":
             default_mode: JobMode = "t2v" if has_t2v else "i2v"
             self._activate_pipeline(default_mode)
+        elif self.memory_mode == "group_offload":
+            # Keep DiT loading lazy so block-level group offloading activates on demand
+            logger.info("Memory mode 'group_offload': block-level group offloading will activate on demand.")
         else:
             # dynamic_swap loads active pipeline lazily on demand to conserve host RAM
             logger.info("Memory mode 'dynamic_swap': DiT weights will load on demand per task mode.")
@@ -312,6 +374,7 @@ class Wan22Engine(BaseVideoEngine):
             text_encoder=self._text_encoder,
             vae=self._vae,
             torch_dtype=torch.bfloat16,
+            low_cpu_mem_usage=True,
         )
         if self.settings.compile_transformer:
             pipe.transformer = torch.compile(pipe.transformer, mode="max-autotune-no-cudagraphs")
@@ -323,6 +386,7 @@ class Wan22Engine(BaseVideoEngine):
             self._base_t2v_scheduler_config = cfg
         else:
             self._base_i2v_scheduler_config = cfg
+        gc.collect()
         return pipe
 
     def _activate_pipeline(self, mode: JobMode) -> Any:
@@ -342,7 +406,7 @@ class Wan22Engine(BaseVideoEngine):
             other: JobMode = "i2v" if mode == "t2v" else "t2v"
             other_pipe = self._t2v_pipe if other == "t2v" else self._i2v_pipe
             if other_pipe is not None and self._active_gpu_mode == other:
-                logger.info("Moving %s pipeline to CPU to free H100 VRAM for %s", other, mode)
+                logger.info("Moving %s pipeline to CPU to free GPU VRAM for %s", other, mode)
                 other_pipe.to("cpu")
                 torch.cuda.empty_cache()
             pipe = self._t2v_pipe if mode == "t2v" else self._i2v_pipe
@@ -355,6 +419,70 @@ class Wan22Engine(BaseVideoEngine):
             if self._active_gpu_mode != mode:
                 pipe.to("cuda")
                 self._active_gpu_mode = mode
+            return pipe
+
+        if self.memory_mode == "group_offload":
+            other = "i2v" if mode == "t2v" else "t2v"
+            if other == "t2v" and self._t2v_pipe is not None:
+                del self._t2v_pipe
+                self._t2v_pipe = None
+                gc.collect()
+                torch.cuda.empty_cache()
+            elif other == "i2v" and self._i2v_pipe is not None:
+                del self._i2v_pipe
+                self._i2v_pipe = None
+                gc.collect()
+                torch.cuda.empty_cache()
+
+            pipe = self._t2v_pipe if mode == "t2v" else self._i2v_pipe
+            if pipe is None:
+                pipe = self._build_pipeline(mode)
+                try:
+                    cuda = torch.device("cuda")
+                    cpu = torch.device("cpu")
+                    if not self._text_encoder_group_offloaded:
+                        # Never enable use_stream=True on UMT5EncoderModel (Diffusers #11041/#11086)
+                        _apply_component_group_offload(
+                            self._text_encoder,
+                            onload_device=cuda,
+                            offload_device=cpu,
+                            offload_type="block_level",
+                            num_blocks_per_group=4,
+                            use_stream=False,
+                        )
+                        self._text_encoder_group_offloaded = True
+                    _apply_component_group_offload(
+                        pipe.transformer,
+                        onload_device=cuda,
+                        offload_device=cpu,
+                        offload_type="block_level",
+                        num_blocks_per_group=2,
+                        use_stream=True,
+                    )
+                    if getattr(pipe, "transformer_2", None) is not None:
+                        _apply_component_group_offload(
+                            pipe.transformer_2,
+                            onload_device=cuda,
+                            offload_device=cpu,
+                            offload_type="block_level",
+                            num_blocks_per_group=2,
+                            use_stream=True,
+                        )
+                    self._vae.to(cuda)
+                    logger.info(
+                        "Applied block-level group_offload for %s (text_encoder=4/sync, DiT=2/stream, vae=cuda).",
+                        mode,
+                    )
+                except Exception as exc:
+                    logger.warning(
+                        "group_offload setup failed (%s); falling back to sequential CPU offload.",
+                        exc,
+                    )
+                    pipe.enable_sequential_cpu_offload()
+                if mode == "t2v":
+                    self._t2v_pipe = pipe
+                else:
+                    self._i2v_pipe = pipe
             return pipe
 
         # dynamic_swap
@@ -445,6 +573,9 @@ class Wan22Engine(BaseVideoEngine):
         with torch.inference_mode():
             result = pipe(**kwargs)
         frames = result.frames[0]
+        del result
+        gc.collect()
+        torch.cuda.empty_cache()
 
         if cancel_event.is_set():
             raise GenerationCancelledError("Generation cancelled before encoding.")

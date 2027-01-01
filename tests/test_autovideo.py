@@ -358,7 +358,7 @@ def test_story_renderer_helpers_and_mock_pipeline(tmp_path: Path) -> None:
 
     for dur in (2.0, 4.0, 5.0, 6.5, 10.0):
         nf = compute_wan_num_frames(dur, fps=16)
-        assert 49 <= nf <= 121
+        assert 49 <= nf <= 81
         assert (nf - 1) % 4 == 0
 
     repo_md = Path(__file__).resolve().parents[1] / "storyboards" / "batch2_buddhist_stories.md"
@@ -408,4 +408,20 @@ def test_story_renderer_helpers_and_mock_pipeline(tmp_path: Path) -> None:
         max_shots=2,
     )
     assert all(s["resumed"] for s in manifest2["shots"])
+
+
+def test_wan22_memory_mode_a100_40gb_auto_switch() -> None:
+    from autovideo.engine import Wan22Engine
+
+    # A100-40GB (< 52 GB VRAM) auto-upgrades auto/model_cpu_offload/dynamic_swap to group_offload
+    assert Wan22Engine._resolve_memory_mode("auto", total_vram_gb=40.0, avail_ram_gb=83.0) == "group_offload"
+    assert Wan22Engine._resolve_memory_mode("model_cpu_offload", total_vram_gb=40.0, avail_ram_gb=83.0) == "group_offload"
+    assert Wan22Engine._resolve_memory_mode("dynamic_swap", total_vram_gb=40.0, avail_ram_gb=83.0) == "group_offload"
+    assert Wan22Engine._resolve_memory_mode("group_offload", total_vram_gb=80.0, avail_ram_gb=200.0) == "group_offload"
+
+    # H100-80GB keeps host-RAM-aware selection
+    assert Wan22Engine._resolve_memory_mode("auto", total_vram_gb=80.0, avail_ram_gb=200.0) == "model_cpu_offload"
+    assert Wan22Engine._resolve_memory_mode("auto", total_vram_gb=80.0, avail_ram_gb=83.0) == "dynamic_swap"
+    assert Wan22Engine._resolve_memory_mode("model_cpu_offload", total_vram_gb=80.0, avail_ram_gb=83.0) == "model_cpu_offload"
+
 

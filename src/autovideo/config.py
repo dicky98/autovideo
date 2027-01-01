@@ -9,7 +9,7 @@ from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 EngineMode = Literal["auto", "wan22", "mock"]
-MemoryMode = Literal["auto", "model_cpu_offload", "gpu_resident", "dynamic_swap"]
+MemoryMode = Literal["auto", "model_cpu_offload", "gpu_resident", "dynamic_swap", "group_offload"]
 
 
 class Settings(BaseSettings):

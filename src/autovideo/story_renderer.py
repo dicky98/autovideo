@@ -55,7 +55,7 @@ def compute_wan_num_frames(
     duration_s: float,
     fps: int = 16,
     min_frames: int = 49,
-    max_frames: int = 121,
+    max_frames: int = 81,
 ) -> int:
     """Return a Wan 2.2 valid frame count ((n - 1) % 4 == 0) matching duration_s at fps."""
     min_valid = max(5, 4 * round((min_frames - 1) / 4) + 1)
@@ -601,6 +601,7 @@ def render_story_pipeline(
     height: int = 1280,
     steps: int = 40,
     fps: int = 16,
+    max_frames: int = 81,
     base_seed: int = 202601,
     enable_tts: bool = True,
     tts_voice: str = "zh-CN-YunxiNeural",
@@ -680,7 +681,7 @@ def render_story_pipeline(
                     est = max(4.0, shot.duration_s)
                 target_dur = round(est, 3)
 
-            wan_frames = compute_wan_num_frames(target_dur, fps=fps)
+            wan_frames = compute_wan_num_frames(target_dur, fps=fps, max_frames=max_frames)
 
             # Step B: Generate shot clip (auto-resume if valid clip + json exist)
             shot_mp4 = shots_dir / f"shot_{shot.shot_id:02d}.mp4"
